@@ -2199,6 +2199,7 @@
 </style>
 </head>
 <body data-page="inicio">
+<a class="skip-link" href="#conteudo" id="skipLink">Pular para o conteúdo</a>
 
 <header id="topo">
   <div class="bar">
@@ -2225,6 +2226,7 @@
       <a href="#resultados" data-nav="resultados">Resultados</a>
       <a href="#projetos" data-nav="projetos">Projetos</a>
       <a href="#experiencia" data-nav="experiencia">Experiência</a>
+      <a href="#anotacoes" data-nav="anotacoes">Anotações</a>
       <a href="#contato" data-nav="contato">Contato</a>
     </nav>
   </div>
@@ -2248,9 +2250,13 @@
       <div class="cta-row">
         <a class="btn btn-gold" href="#contato">Vamos conversar?</a>
         <a class="btn btn-outline" href="#resultados">Ver resultados</a>
+        <a class="btn btn-outline" href="data:application/octet-stream;base64,JVBERi0xLjQKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAovQmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEgL1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMgOSAwIFIgL01lZGlhQm94IFsgMCAwIDU5NS4yNzU2IDg0MS44ODk4IF0gL1BhcmVudCA4IDAgUiAvUmVzb3VyY2VzIDw8Ci9Gb250IDEgMCBSIC9Qcm9jU2V0IFsgL1BERiAvVGV4dCAvSW1hZ2VCIC9JbWFnZUMgL0ltYWdlSSBdCj4+IC9Sb3RhdGUgMCAvVHJhbnMgPDwKCj4+IAogIC9UeXBlIC9QYWdlCj4+CmVuZG9iago1IDAgb2JqCjw8Ci9Db250ZW50cyAxMCAwIFIgL01lZGlhQm94IFsgMCAwIDU5NS4yNzU2IDg0MS44ODk4IF0gL1BhcmVudCA4IDAgUiAvUmVzb3VyY2VzIDw8Ci9Gb250IDEgMCBSIC9Qcm9jU2V0IFsgL1BERiAvVGV4dCAvSW1hZ2VCIC9JbWFnZUMgL0ltYWdlSSBdCj4+IC9Sb3RhdGUgMCAvVHJhbnMgPDwKCj4+IAogIC9UeXBlIC9QYWdlCj4+CmVuZG9iago2IDAgb2JqCjw8Ci9QYWdlTW9kZSAvVXNlTm9uZSAvUGFnZXMgOCAwIFIgL1R5cGUgL0NhdGFsb2cKPj4KZW5kb2JqCjcgMCBvYmoKPDwKL0F1dGhvciAoRW5pbyBTYW50YW5hKSAvQ3JlYXRpb25EYXRlIChEOjIwMjYxMjIyMDMzMTQ3KzAwJzAwJykgL0NyZWF0b3IgKFwodW5zcGVjaWZpZWRcKSkgL0tleXdvcmRzICgpIC9Nb2REYXRlIChEOjIwMjYxMjIyMDMzMTQ3KzAwJzAwJykgL1Byb2R1Y2VyIChSZXBvcnRMYWIgUERGIExpYnJhcnkgLSBcKG9wZW5zb3VyY2VcKSkgCiAgL1N1YmplY3QgKEFuYWxpc3RhIFNcMzUybmlvciBkZSBFLWNvbW1lcmNlICYgTWFya2V0cGxhY2VzKSAvVGl0bGUgKEVuaW8gU2FudGFuYSBcMjA0IEN1cnJcMzU1Y3VsbykgL1RyYXBwZWQgL0ZhbHNlCj4+CmVuZG9iago4IDAgb2JqCjw8Ci9Db3VudCAyIC9LaWRzIFsgNCAwIFIgNSAwIFIgXSAvVHlwZSAvUGFnZXMKPj4KZW5kb2JqCjkgMCBvYmoKPDwKL0ZpbHRlciBbIC9BU0NJSTg1RGVjb2RlIC9GbGF0ZURlY29kZSBdIC9MZW5ndGggMjA1OQo+PgpzdHJlYW0KR2IhO2Q5aUtlOyZBQFpjcVFPY3IpXkZ1LFMnciI5aDpgUGwjWipQVzEuWW4yNysrJT5mcUohJnBbdVVuQVYxZV9VZ091VCNZVXFhbVxiTzRdJmYnNE8oXEtpImpzcXQzcklHT2NfcChgSChibyJvYmo8LG1zV21cKCtXblBNMjIpV1VFZzI7NW9iNl0mIXBSQl9CYigmKi5sNlJMMURXWDBdb2U6QEIiY29URFknbiM7MDZLU1gpbXNQcGdFRk1Eb1gqOChZTkdGcyQ3IkNzLTU1ZmxHPmJpJ2I1LyhVSTkkYHEwI01RbEonKTpcKkZXLUliKzA3QldYb2QrJkNzX1xHUCxVc2pycShQT11GVWdOQT0wVjtvPmJzYStfPm9bKlhvKFc4RmZiVC4qLzQtUzdTRCEnWj5mPlBSSSw/bygkdWU/PDFxaEtVQGRrZXAncUwuaVdpSjxoPm5DLzJIUXRhTVJmQTBoaWNNMSlubz1AIlVfIyMiJkZqN0c3bTUwP11xT0UjbyosSDYrJVEjK0EnaUQhcSxxPTBqQkUtcEgsc1MuKDFuWEVGZU1NbSpYLVBGLnQocyE9PWVWQldrUCVbMyhjRHBEYGYkPTQyMTU9RzJhOUVoc29xXSg7OG8nTiszcTlNUEQhLEs6IjprZysyUkgiYmVcNCVZYig1YW0hUitoSnExJnJGRVZJYkMnJGNiOWBYRl1oO01RTUIpYlhpaFdwNnApSURyMURyKSJBMT9rJ1xgO0BSPixEKEFLISxlLzpbTW1UUSVpJWwpai0mOC9HZDpmMGJtXi1oZTRLXDVwczcyKVkkK2xNVz9PTT9FMjFgUUlqaD1DVksiL2BnVzA8MCRTWjUsTXU5ZmpJRStPQVYqPDUnP0slK2FeQXFeOF4ocjE4NkdIX11Wai8kWjo3SCFYNS49UF1zQkU7Um5POW1HZFUvXyZfal9Va1E9a0I5W2ZEdSlbU15gbERfX2xcLklQPjhKOipVTGpYcTpCLj1RQCgxcUNxbD0kW1ZHZlJIaE9mXHUnSydOU2xMYmNuMUtvKk9XQzRIZ1YqdUpRMFZLW04iTWJJKGlQVipgW2lXdTMpUjdYRUQmSHVtS048JWhFRCwwX15TQj4kY0M8bDdvZlo6P2ZVampjcCtAcDE3bEVVVkg2b2JTZV5KJUtoRGgtPj5XYG8vPVNjaCNUI2xwaXNdXUpxSSUmMVQqUC9RMVhXYE5TM2U+PFJnOG88QjZScklQcmJiVlI0U2QqVCdQTikzVWhDNHFOLjc3a0I9QjFYNzhEMSpkNy5KXC1HSGczMUohdDNuKD4rJzUjO1g8NmNmM051RmcnMV5saFVmc1JNOjcvQ0tsRHVKRW48YEErRmlfRjMvV1UuMjw3QnIjM2NTVSRxaipKb2AnZzZSWTA6Sy89UlwtRFsxRm8zWGReZ19gTDpDYEhWZnFbPmFNcyUvNmIhMSVpOFNDJV1fMmtVbSRmZEYlQC5vKlVvcEtgbWZbanBFaGxhVE9FRiItclheJTc1YDA7MV1BRFBhSyI+XlJdIk1rZiZXMGhaKGxVbyRyTiRvWjdIVixrUmVbNihbNWBQTCcmW0AuU2o4XCRcQGtxKEVvOzcyUUxmIVRBXk5fZkxWLWshX08nalI5akEhUTNcLF9KYTw8XVMpLTdwYSpOLEM1aTRxXkQmUW0ycilTNV9IOkM+PFZSNUJGMkNSLDAvTVhQRCEiPTpsXDVTXjEhUnAmMWs9cDg3Ym1zMXBPZkBYVTxXNlM/P1QySllpLDlqU1olNiQjIW5jWzhFWy4qdDdrOlJtcDYoOlArI0lcTkUqamlfKD1mZ2MoUzRVYFxFMihTSSd0XzgoT3BDK1dZWlA+MktyJz4kRURFVT5TTnImZmo6Wj1bIVs5OFkva1xEPj1DSGgpS01GdDsjW10zWUl0aThjZXAwbi5HNi86OjExY0xkWXJDRyhSL1JFNEdVM0E2PHE9XzVqMyJTRHJJPlwzTUxvXUFUOG9TK3JebVBDTy4/UTcuRnE1VUZ1T1shaDVTQHFJXyFRXkVNQURWOUw4YkBmK08jUSM2Yj5JVEEqLVIuJE8zLnFSZzEiKVMxS1VZPWdXLnQ/QEpZITVNQF07XlZOI1c0bThTOlBoMUZFcW9oLi4lV2FPYyFWXkdoN0BsTzFeRCVFM3NjbCQ+Ij9EL1BsYElnb2NkaDZVYzYxMFlDTDo6OCpAOF0iKTYtJkhASUFFVSowPDpyXDhVNFkma3VhISRDNVQjSWNYUGxFSTRVdCcyUlA2ZDgjcTNHZj1qJWslR1RMQW80Y1poKS83UTldbm0lP0RHLXFXXVgwYjsxYmpFKSliIk8qJSpldWhoTkRLKmswck8+OTA8SltYYTJQZElBIS1iYipUU1s2Q0MqLFw8NWJDPEhGKWtPYDBEcV0wald1LS03WlhpajwpSz5Jak85K1Z1KjIwL3A/bmdVRjhGPWEtVXFEOVFgVGlXXT0qRSRQXnVFb1xBZkNbXF0uLjthZnMlIVpPYC1CMm8zP1dCZDRcVUIlVjpsL1B1alNcaVkoPTg9ViZebkJUQVtFP0s9azEjZWxGRkAxYiVBKjpUMWNMVjxCUnVwUVJIVFxxOmFvRzMuTy0yUGQhV0tiP24pLj8iXVA3ST9eR05bYlhlR2RfS2piMUpAOlNWP3QkKmRiLGhXQU4/dEluNXMpVVNJT1MsN1xPPSxQNzRobSYrVkQkVzt+PmVuZHN0cmVhbQplbmRvYmoKMTAgMCBvYmoKPDwKL0ZpbHRlciBbIC9BU0NJSTg1RGVjb2RlIC9GbGF0ZURlY29kZSBdIC9MZW5ndGggMTM5NAo+PgpzdHJlYW0KR2F1YFI5aUwoMyZBQFpjcVFOcjhObHRPajVLTVVdUS5dVV8jKTRDRWIhanIsUidBNGZnIkAoU0lfMC89JU51OEllLmR1TzxiLzMsV1ZjP2UxW3NuT20vTmpdMzE3UzAoQyYqPWFYc2E0JTpGMmRVV01CMSpwWmpdT1crYy0hSjw/PWd1QmVsXC47cW5wOWdMXFhYbl9KSyldWE9JSS5Ock1zckJTbTpVNDA/ZDwoWFRMZzRCQ0krKilLMkdLW0JgdDRFXidnTFI8MkBzWGJrR1ZXTz8qdVFLKEVmUFYkI2E+PENtSzBMNHNrT2pXUj1jQEliZHNxTShVYChscyg9UWo0NXVXdFckMCovIl9CNFMvbHBGJ3JtcUppOThGQGNKNW5DP2QmJG82Q2AsP0JrKDRHaW5lVSgnKyFhN0ZwNFBscyZLYSRzJVUkcUFsNlUha09LaFNeSkJGOTBqY2UpJVRpUGspK2FsQnBDVGExKU0qXFdGYDJSV1BHR08vTz8yUCFFIUo7Sk5JPz1FbmhsOEpFIih1V08iWT82Kl4hNjdNOF9QPjMxcSY4NWxSRTdhZ3FtcT9nIWdYSVEkaC9Kamk+JS8zakRcNWk3LVIuMmsoVishP0JCNTY1MFQ1Ly8wXVopTFBMP2gnU0xSdVtQbVU1VjRiY1JmXy9JR1kzJE4xaEpUVERYO1xPNzFyMHAsVVVIJVgvNCNPW1gtRjktU0olaz05bGcuPjx0JjlsXS9sO2YpSEhzL0trXEByckNCcE8kPl1VVSJSMCtyJiswaTw+ckpKQnVDQVNFUWNIJW5VVjxJblk3YSVLQjUyamRVWU9tKW9MUzBhbURxKWFmTCgoIkgrO1lhdVZrTyNZaUVXLT9SX0xpWT9qbW81cjVnKCFJRjlVVD0kZEZCbU1uRTEjOiE1SytYQDFgP2dqZEpOITZCN281VWFdUjhMOj8kUGZlW2hKcSU1XGhWVFpnYCtianVsJUxaZUpcXE1ELFQpQUthKzxKalAkZVxvMD82bmcxPCUvLS9YImFwcVxCVnFSLWhZQl5MJGhocjRTOUkuKlAnUFw8LmhgSDtRKVJXMFk+PEM+T05HR2haVTtzMWMhdEtdJShGRmtFZWdXP20tYDNhL0k/N1N0Uio0R2FbW09mKzZbOWRWJ245JVlUaFliY1F0K0licDduUjVCP2QsbipeaDUkZVxQO0wvWE1AQSZDYW0zMi84VSRNMCEuaSVeLSE2Z0dbMjIwKU5kZnQ9ZzdLQ29qWyxdUXBAWCpCWW5KW2ZbWVcjI10laS1rX1YlLTBnaj9va2ZDSFZQKmsqa2FDbEgsImgmX2cnJS47Ji5RPW1ZYkdobWlcQ2hpcV8/VyEwPjJOY1IpUWVJZD9KVG5aTzVAZSddLCpEI29vdE8oVUtBR0BFWmR0cFFVYDs/cXBCJlhfPjBcazxYV1oiVzJHa0ghZl1zPixvKlJHVGJoJXBwS3E6W19EciRkOUcxOjB1UkBCQnJnSW4+V2tCWDVbXkpfdGspKnE6ZkUmYiE+LGFuaDFBS3BhJSg1SlttNGtGbkcqRUxfYzo8TTpBXlFiMHNQOzVtVDxvSGpFRj4jc0IpdCpGKkZdMWlyQ2oqQHBjJlJkMkIjNkpcTC4vay5ZdEFwU2ljU3R1YStGbmVwN1pxS1o8RUVdP2w1Zzw3WzA7aTwlSTReWUBoMnFeUTc1O2RzWzoiNFplW2FobGMzK3JoWSlCNzdqK2JFP2hdS0w+L2VHWz9RUVVmY1crRjkuTjddOHQzYkJrZDUpPidWKTF0LjVUYDxDVDgiXj0nQyhQWGYyLCxmTzVVVidoK3RDW1g+c0tKKDVtLDJ1fj5lbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCAxMQowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwNjEgMDAwMDAgbiAKMDAwMDAwMDEwMiAwMDAwMCBuIAowMDAwMDAwMjA5IDAwMDAwIG4gCjAwMDAwMDAzMjEgMDAwMDAgbiAKMDAwMDAwMDUyNCAwMDAwMCBuIAowMDAwMDAwNzI4IDAwMDAwIG4gCjAwMDAwMDA3OTYgMDAwMDAgbiAKMDAwMDAwMTEyNCAwMDAwMCBuIAowMDAwMDAxMTg5IDAwMDAwIG4gCjAwMDAwMDMzMzkgMDAwMDAgbiAKdHJhaWxlcgo8PAovSUQgCls8MGRhZTcyOWFkYWQ4NTEyZGUwNTQ1MmZjYzVjYTE4MDg+PDBkYWU3MjlhZGFkODUxMmRlMDU0NTJmY2M1Y2ExODA4Pl0KJSBSZXBvcnRMYWIgZ2VuZXJhdGVkIFBERiBkb2N1bWVudCAtLSBkaWdlc3QgKG9wZW5zb3VyY2UpCgovSW5mbyA3IDAgUgovUm9vdCA2IDAgUgovU2l6ZSAxMQo+PgpzdGFydHhyZWYKNDgyNQolJUVPRgo=" download="Enio-Santana-CV.pdf">Baixar CV (PDF)</a>
       </div>
-      <ul class="hero-channels" aria-label="Canais de atuação">
-        <li>Mercado Livre</li><li>Shopee</li><li>Amazon</li><li>Magalu</li>
+      <ul class="hero-channels hero-brands" aria-label="Marketplaces em que atuo">
+        <li><span class="brand-mark brand-ml" aria-hidden="true">ML</span>Mercado Livre</li>
+        <li><span class="brand-mark brand-shopee" aria-hidden="true">S</span>Shopee</li>
+        <li><span class="brand-mark brand-amazon" aria-hidden="true">a</span>Amazon</li>
+        <li><span class="brand-mark brand-magalu" aria-hidden="true">M</span>Magalu</li>
       </ul>
     </div>
     <div class="hero-results" aria-label="Principais resultados do case mais recente">
@@ -2278,20 +2284,68 @@
   <section class="numbers-band" aria-label="Números em destaque dos cases">
     <div class="wrap numbers-grid">
       <div class="number-item reveal">
-        <strong>R$ 350.303,46</strong>
+        <strong data-count-to="350303.46" data-count-format="brl">R$ 350.303,46</strong>
         <span>de faturamento nos 4 meses de atuação (out/2023–jan/2024) no case de variedades — Mercado Livre, Shopee e Amazon</span>
       </div>
       <div class="number-item reveal">
-        <strong>8.011</strong>
+        <strong data-count-to="8011" data-count-format="int">8.011</strong>
         <span>vendas na operação de variedades em marketplaces (abr/2024–jan/2025)</span>
       </div>
       <div class="number-item reveal">
-        <strong>ROAS 10,7x</strong>
+        <strong data-count-to="10.7" data-count-format="roas">ROAS 10,7x</strong>
         <span>em ads no período do case de variedades (out/2023–jan/2024)</span>
       </div>
       <div class="number-item reveal">
-        <strong>+21 mil</strong>
+        <strong data-count-to="21" data-count-format="mil">+21 mil</strong>
         <span>pedidos registrados desde março de 2025 no case de tecidos e decoração</span>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- POR QUE EU -->
+  <section class="section why" id="por-que-eu" aria-label="Por que trabalhar comigo">
+    <div class="wrap">
+      <h2 class="reveal">Por que eu<span class="dot">.</span></h2>
+      <p class="lead reveal">Seller na prática e estrategista de dados: conheço a operação
+      dos dois lados do balcão — e mostro o resultado em número.</p>
+      <div class="why-grid">
+        <article class="why-card reveal">
+          <span class="why-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h13M13 3l4 4-4 4M20 17H7M11 13l-4 4 4 4"/></svg></span>
+          <h3>Dois lados do balcão</h3>
+          <p>Já vendi no varejo físico, tive minha própria loja de variedades e hoje opero
+          marketplaces por dentro. Sei o que o seller sente — e o que a operação precisa.</p>
+        </article>
+        <article class="why-card reveal">
+          <span class="why-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 3h8l10 10-8 8L3 11V3Z"/><circle cx="7.5" cy="7.5" r="1.6"/></svg></span>
+          <h3>Precificação com margem</h3>
+          <p>Curva ABC, cálculo de margem e ajuste de preço com critério: no case de tecidos
+          e decoração, a margem subiu de 3 a 7 pontos percentuais vendendo mais.</p>
+        </article>
+        <article class="why-card reveal">
+          <span class="why-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11v3l4 1 2 6h3l-2-6 11 4V5L7 10H3v1Z"/><path d="M18 9a4 4 0 0 1 0 6"/></svg></span>
+          <h3>Ads com retorno medido</h3>
+          <p>Mercado Ads, Shopee Ads e Amazon Ads com olho no ACOS e no ROAS — no case de
+          variedades, ROAS de 10,7x no período.</p>
+        </article>
+        <article class="why-card reveal">
+          <span class="why-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></span>
+          <h3>BI que vira decisão</h3>
+          <p>Power BI e Looker Studio para enxergar vendas, margem e mídia sem depender de
+          planilha manual — número acompanhado de perto, ajuste rápido.</p>
+        </article>
+        <article class="why-card reveal">
+          <span class="why-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5 5l2.1 2.1M16.9 16.9 19 19M19 5l-2.1 2.1M7.1 16.9 5 19"/></svg></span>
+          <h3>Automação do repetitivo</h3>
+          <p>AppSheet, Google Script e IA aplicada ao dia a dia, para tirar o trabalho
+          repetitivo da frente e sobrar tempo para decidir.</p>
+        </article>
+        <article class="why-card reveal">
+          <span class="why-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="8" height="8"/><rect x="13" y="3" width="8" height="8"/><rect x="3" y="13" width="8" height="8"/><rect x="13" y="13" width="8" height="8"/></svg></span>
+          <h3>Operação multicanal completa</h3>
+          <p>Catálogo, preço, estoque, reputação, SAC, promoções e fulfillment em Mercado
+          Livre, Shopee, Amazon e Magalu — a rotina inteira, não só o anúncio.</p>
+        </article>
       </div>
     </div>
   </section>
@@ -2334,7 +2388,7 @@
           </span>
         </a>
         <a class="shortcut" href="#resultados">
-          <img src="assets/cartao-resultados.webp" width="640" height="400" alt="" loading="lazy" decoding="async">
+          <img src="assets/cartao-resultados.webp" width="640" height="400" alt="Notebook e celular com gráficos de barras crescentes em teal, ao lado de caixas de encomenda" loading="lazy" decoding="async">
           <span class="shortcut-body">
             <strong>Resultados</strong>
             <span>Cases de marketplaces em números e gráficos.</span>
@@ -2342,7 +2396,7 @@
           </span>
         </a>
         <a class="shortcut" href="#projetos">
-          <img src="assets/cartao-projetos.webp" width="640" height="400" alt="" loading="lazy" decoding="async">
+          <img src="assets/cartao-projetos.webp" width="640" height="400" alt="Prateleiras de loja cheias de produtos coloridos em teal, mint e coral" loading="lazy" decoding="async">
           <span class="shortcut-body">
             <strong>Projetos</strong>
             <span>Cases de e-commerce por setor, projeto a projeto.</span>
@@ -2350,7 +2404,7 @@
           </span>
         </a>
         <a class="shortcut" href="#experiencia">
-          <img src="assets/cartao-experiencia.webp" width="640" height="400" alt="" loading="lazy" decoding="async">
+          <img src="assets/cartao-experiencia.webp" width="640" height="400" alt="Escadaria teal em escritório claro com plantas, com profissional subindo os degraus" loading="lazy" decoding="async">
           <span class="shortcut-body">
             <strong>Experiência</strong>
             <span>Trajetória profissional e atuação como autônomo.</span>
@@ -2522,6 +2576,47 @@
           </ul>
         </div>
       </div>
+
+      <div class="tools-level reveal">
+        <h3>Domínio das ferramentas</h3>
+        <ul class="tools-grid">
+            <li class="tool-row reveal">
+              <div class="tool-head"><strong>Power BI</strong><span class="tool-level">Avançado</span></div>
+              <div class="tool-bar" role="img" aria-label="Domínio de Power BI: avançado"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span></div>
+              <p>Painéis de vendas, margem e mídia para acompanhar a operação.</p>
+            </li>
+            <li class="tool-row reveal">
+              <div class="tool-head"><strong>Looker Studio</strong><span class="tool-level">Avançado</span></div>
+              <div class="tool-bar" role="img" aria-label="Domínio de Looker Studio: avançado"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span></div>
+              <p>Relatórios dos cases e da rotina de marketplaces.</p>
+            </li>
+            <li class="tool-row reveal">
+              <div class="tool-head"><strong>Bling</strong><span class="tool-level">Avançado</span></div>
+              <div class="tool-bar" role="img" aria-label="Domínio de Bling: avançado"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span></div>
+              <p>ERP da operação: estoque, pedidos e controle do dia a dia.</p>
+            </li>
+            <li class="tool-row reveal">
+              <div class="tool-head"><strong>Google Script</strong><span class="tool-level">Intermediário</span></div>
+              <div class="tool-bar" role="img" aria-label="Domínio de Google Script: intermediário"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class=""></span></div>
+              <p>Automações em planilhas e rotinas que se repetem.</p>
+            </li>
+            <li class="tool-row reveal">
+              <div class="tool-head"><strong>AppSheet</strong><span class="tool-level">Intermediário</span></div>
+              <div class="tool-bar" role="img" aria-label="Domínio de AppSheet: intermediário"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class=""></span></div>
+              <p>Aplicativos internos simples para a operação.</p>
+            </li>
+            <li class="tool-row reveal">
+              <div class="tool-head"><strong>Magis5</strong><span class="tool-level">Intermediário</span></div>
+              <div class="tool-bar" role="img" aria-label="Domínio de Magis5: intermediário"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class=""></span></div>
+              <p>Gestão de pedidos e integração com os canais.</p>
+            </li>
+            <li class="tool-row reveal">
+              <div class="tool-head"><strong>Loja Integrada</strong><span class="tool-level">Intermediário</span></div>
+              <div class="tool-bar" role="img" aria-label="Domínio de Loja Integrada: intermediário"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class=""></span></div>
+              <p>Loja própria integrada à operação multicanal.</p>
+            </li>
+        </ul>
+      </div>
     </div>
   </section>
 
@@ -2535,7 +2630,11 @@
           Compramais e consultoria de marketplaces na SellerOn — além da atuação como autônomo
           em projetos de e-commerce.</p>
         </div>
-        <a class="btn" href="#experiencia">Ver a trajetória completa</a>
+        <div class="exp-actions">
+          <a class="btn" href="#experiencia">Ver a trajetória completa</a>
+          <a class="btn btn-outline" href="data:application/octet-stream;base64,JVBERi0xLjQKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAovQmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEgL1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMgOSAwIFIgL01lZGlhQm94IFsgMCAwIDU5NS4yNzU2IDg0MS44ODk4IF0gL1BhcmVudCA4IDAgUiAvUmVzb3VyY2VzIDw8Ci9Gb250IDEgMCBSIC9Qcm9jU2V0IFsgL1BERiAvVGV4dCAvSW1hZ2VCIC9JbWFnZUMgL0ltYWdlSSBdCj4+IC9Sb3RhdGUgMCAvVHJhbnMgPDwKCj4+IAogIC9UeXBlIC9QYWdlCj4+CmVuZG9iago1IDAgb2JqCjw8Ci9Db250ZW50cyAxMCAwIFIgL01lZGlhQm94IFsgMCAwIDU5NS4yNzU2IDg0MS44ODk4IF0gL1BhcmVudCA4IDAgUiAvUmVzb3VyY2VzIDw8Ci9Gb250IDEgMCBSIC9Qcm9jU2V0IFsgL1BERiAvVGV4dCAvSW1hZ2VCIC9JbWFnZUMgL0ltYWdlSSBdCj4+IC9Sb3RhdGUgMCAvVHJhbnMgPDwKCj4+IAogIC9UeXBlIC9QYWdlCj4+CmVuZG9iago2IDAgb2JqCjw8Ci9QYWdlTW9kZSAvVXNlTm9uZSAvUGFnZXMgOCAwIFIgL1R5cGUgL0NhdGFsb2cKPj4KZW5kb2JqCjcgMCBvYmoKPDwKL0F1dGhvciAoRW5pbyBTYW50YW5hKSAvQ3JlYXRpb25EYXRlIChEOjIwMjYxMjIyMDMzMTQ3KzAwJzAwJykgL0NyZWF0b3IgKFwodW5zcGVjaWZpZWRcKSkgL0tleXdvcmRzICgpIC9Nb2REYXRlIChEOjIwMjYxMjIyMDMzMTQ3KzAwJzAwJykgL1Byb2R1Y2VyIChSZXBvcnRMYWIgUERGIExpYnJhcnkgLSBcKG9wZW5zb3VyY2VcKSkgCiAgL1N1YmplY3QgKEFuYWxpc3RhIFNcMzUybmlvciBkZSBFLWNvbW1lcmNlICYgTWFya2V0cGxhY2VzKSAvVGl0bGUgKEVuaW8gU2FudGFuYSBcMjA0IEN1cnJcMzU1Y3VsbykgL1RyYXBwZWQgL0ZhbHNlCj4+CmVuZG9iago4IDAgb2JqCjw8Ci9Db3VudCAyIC9LaWRzIFsgNCAwIFIgNSAwIFIgXSAvVHlwZSAvUGFnZXMKPj4KZW5kb2JqCjkgMCBvYmoKPDwKL0ZpbHRlciBbIC9BU0NJSTg1RGVjb2RlIC9GbGF0ZURlY29kZSBdIC9MZW5ndGggMjA1OQo+PgpzdHJlYW0KR2IhO2Q5aUtlOyZBQFpjcVFPY3IpXkZ1LFMnciI5aDpgUGwjWipQVzEuWW4yNysrJT5mcUohJnBbdVVuQVYxZV9VZ091VCNZVXFhbVxiTzRdJmYnNE8oXEtpImpzcXQzcklHT2NfcChgSChibyJvYmo8LG1zV21cKCtXblBNMjIpV1VFZzI7NW9iNl0mIXBSQl9CYigmKi5sNlJMMURXWDBdb2U6QEIiY29URFknbiM7MDZLU1gpbXNQcGdFRk1Eb1gqOChZTkdGcyQ3IkNzLTU1ZmxHPmJpJ2I1LyhVSTkkYHEwI01RbEonKTpcKkZXLUliKzA3QldYb2QrJkNzX1xHUCxVc2pycShQT11GVWdOQT0wVjtvPmJzYStfPm9bKlhvKFc4RmZiVC4qLzQtUzdTRCEnWj5mPlBSSSw/bygkdWU/PDFxaEtVQGRrZXAncUwuaVdpSjxoPm5DLzJIUXRhTVJmQTBoaWNNMSlubz1AIlVfIyMiJkZqN0c3bTUwP11xT0UjbyosSDYrJVEjK0EnaUQhcSxxPTBqQkUtcEgsc1MuKDFuWEVGZU1NbSpYLVBGLnQocyE9PWVWQldrUCVbMyhjRHBEYGYkPTQyMTU9RzJhOUVoc29xXSg7OG8nTiszcTlNUEQhLEs6IjprZysyUkgiYmVcNCVZYig1YW0hUitoSnExJnJGRVZJYkMnJGNiOWBYRl1oO01RTUIpYlhpaFdwNnApSURyMURyKSJBMT9rJ1xgO0BSPixEKEFLISxlLzpbTW1UUSVpJWwpai0mOC9HZDpmMGJtXi1oZTRLXDVwczcyKVkkK2xNVz9PTT9FMjFgUUlqaD1DVksiL2BnVzA8MCRTWjUsTXU5ZmpJRStPQVYqPDUnP0slK2FeQXFeOF4ocjE4NkdIX11Wai8kWjo3SCFYNS49UF1zQkU7Um5POW1HZFUvXyZfal9Va1E9a0I5W2ZEdSlbU15gbERfX2xcLklQPjhKOipVTGpYcTpCLj1RQCgxcUNxbD0kW1ZHZlJIaE9mXHUnSydOU2xMYmNuMUtvKk9XQzRIZ1YqdUpRMFZLW04iTWJJKGlQVipgW2lXdTMpUjdYRUQmSHVtS048JWhFRCwwX15TQj4kY0M8bDdvZlo6P2ZVampjcCtAcDE3bEVVVkg2b2JTZV5KJUtoRGgtPj5XYG8vPVNjaCNUI2xwaXNdXUpxSSUmMVQqUC9RMVhXYE5TM2U+PFJnOG88QjZScklQcmJiVlI0U2QqVCdQTikzVWhDNHFOLjc3a0I9QjFYNzhEMSpkNy5KXC1HSGczMUohdDNuKD4rJzUjO1g8NmNmM051RmcnMV5saFVmc1JNOjcvQ0tsRHVKRW48YEErRmlfRjMvV1UuMjw3QnIjM2NTVSRxaipKb2AnZzZSWTA6Sy89UlwtRFsxRm8zWGReZ19gTDpDYEhWZnFbPmFNcyUvNmIhMSVpOFNDJV1fMmtVbSRmZEYlQC5vKlVvcEtgbWZbanBFaGxhVE9FRiItclheJTc1YDA7MV1BRFBhSyI+XlJdIk1rZiZXMGhaKGxVbyRyTiRvWjdIVixrUmVbNihbNWBQTCcmW0AuU2o4XCRcQGtxKEVvOzcyUUxmIVRBXk5fZkxWLWshX08nalI5akEhUTNcLF9KYTw8XVMpLTdwYSpOLEM1aTRxXkQmUW0ycilTNV9IOkM+PFZSNUJGMkNSLDAvTVhQRCEiPTpsXDVTXjEhUnAmMWs9cDg3Ym1zMXBPZkBYVTxXNlM/P1QySllpLDlqU1olNiQjIW5jWzhFWy4qdDdrOlJtcDYoOlArI0lcTkUqamlfKD1mZ2MoUzRVYFxFMihTSSd0XzgoT3BDK1dZWlA+MktyJz4kRURFVT5TTnImZmo6Wj1bIVs5OFkva1xEPj1DSGgpS01GdDsjW10zWUl0aThjZXAwbi5HNi86OjExY0xkWXJDRyhSL1JFNEdVM0E2PHE9XzVqMyJTRHJJPlwzTUxvXUFUOG9TK3JebVBDTy4/UTcuRnE1VUZ1T1shaDVTQHFJXyFRXkVNQURWOUw4YkBmK08jUSM2Yj5JVEEqLVIuJE8zLnFSZzEiKVMxS1VZPWdXLnQ/QEpZITVNQF07XlZOI1c0bThTOlBoMUZFcW9oLi4lV2FPYyFWXkdoN0BsTzFeRCVFM3NjbCQ+Ij9EL1BsYElnb2NkaDZVYzYxMFlDTDo6OCpAOF0iKTYtJkhASUFFVSowPDpyXDhVNFkma3VhISRDNVQjSWNYUGxFSTRVdCcyUlA2ZDgjcTNHZj1qJWslR1RMQW80Y1poKS83UTldbm0lP0RHLXFXXVgwYjsxYmpFKSliIk8qJSpldWhoTkRLKmswck8+OTA8SltYYTJQZElBIS1iYipUU1s2Q0MqLFw8NWJDPEhGKWtPYDBEcV0wald1LS03WlhpajwpSz5Jak85K1Z1KjIwL3A/bmdVRjhGPWEtVXFEOVFgVGlXXT0qRSRQXnVFb1xBZkNbXF0uLjthZnMlIVpPYC1CMm8zP1dCZDRcVUIlVjpsL1B1alNcaVkoPTg9ViZebkJUQVtFP0s9azEjZWxGRkAxYiVBKjpUMWNMVjxCUnVwUVJIVFxxOmFvRzMuTy0yUGQhV0tiP24pLj8iXVA3ST9eR05bYlhlR2RfS2piMUpAOlNWP3QkKmRiLGhXQU4/dEluNXMpVVNJT1MsN1xPPSxQNzRobSYrVkQkVzt+PmVuZHN0cmVhbQplbmRvYmoKMTAgMCBvYmoKPDwKL0ZpbHRlciBbIC9BU0NJSTg1RGVjb2RlIC9GbGF0ZURlY29kZSBdIC9MZW5ndGggMTM5NAo+PgpzdHJlYW0KR2F1YFI5aUwoMyZBQFpjcVFOcjhObHRPajVLTVVdUS5dVV8jKTRDRWIhanIsUidBNGZnIkAoU0lfMC89JU51OEllLmR1TzxiLzMsV1ZjP2UxW3NuT20vTmpdMzE3UzAoQyYqPWFYc2E0JTpGMmRVV01CMSpwWmpdT1crYy0hSjw/PWd1QmVsXC47cW5wOWdMXFhYbl9KSyldWE9JSS5Ock1zckJTbTpVNDA/ZDwoWFRMZzRCQ0krKilLMkdLW0JgdDRFXidnTFI8MkBzWGJrR1ZXTz8qdVFLKEVmUFYkI2E+PENtSzBMNHNrT2pXUj1jQEliZHNxTShVYChscyg9UWo0NXVXdFckMCovIl9CNFMvbHBGJ3JtcUppOThGQGNKNW5DP2QmJG82Q2AsP0JrKDRHaW5lVSgnKyFhN0ZwNFBscyZLYSRzJVUkcUFsNlUha09LaFNeSkJGOTBqY2UpJVRpUGspK2FsQnBDVGExKU0qXFdGYDJSV1BHR08vTz8yUCFFIUo7Sk5JPz1FbmhsOEpFIih1V08iWT82Kl4hNjdNOF9QPjMxcSY4NWxSRTdhZ3FtcT9nIWdYSVEkaC9Kamk+JS8zakRcNWk3LVIuMmsoVishP0JCNTY1MFQ1Ly8wXVopTFBMP2gnU0xSdVtQbVU1VjRiY1JmXy9JR1kzJE4xaEpUVERYO1xPNzFyMHAsVVVIJVgvNCNPW1gtRjktU0olaz05bGcuPjx0JjlsXS9sO2YpSEhzL0trXEByckNCcE8kPl1VVSJSMCtyJiswaTw+ckpKQnVDQVNFUWNIJW5VVjxJblk3YSVLQjUyamRVWU9tKW9MUzBhbURxKWFmTCgoIkgrO1lhdVZrTyNZaUVXLT9SX0xpWT9qbW81cjVnKCFJRjlVVD0kZEZCbU1uRTEjOiE1SytYQDFgP2dqZEpOITZCN281VWFdUjhMOj8kUGZlW2hKcSU1XGhWVFpnYCtianVsJUxaZUpcXE1ELFQpQUthKzxKalAkZVxvMD82bmcxPCUvLS9YImFwcVxCVnFSLWhZQl5MJGhocjRTOUkuKlAnUFw8LmhgSDtRKVJXMFk+PEM+T05HR2haVTtzMWMhdEtdJShGRmtFZWdXP20tYDNhL0k/N1N0Uio0R2FbW09mKzZbOWRWJ245JVlUaFliY1F0K0licDduUjVCP2QsbipeaDUkZVxQO0wvWE1AQSZDYW0zMi84VSRNMCEuaSVeLSE2Z0dbMjIwKU5kZnQ9ZzdLQ29qWyxdUXBAWCpCWW5KW2ZbWVcjI10laS1rX1YlLTBnaj9va2ZDSFZQKmsqa2FDbEgsImgmX2cnJS47Ji5RPW1ZYkdobWlcQ2hpcV8/VyEwPjJOY1IpUWVJZD9KVG5aTzVAZSddLCpEI29vdE8oVUtBR0BFWmR0cFFVYDs/cXBCJlhfPjBcazxYV1oiVzJHa0ghZl1zPixvKlJHVGJoJXBwS3E6W19EciRkOUcxOjB1UkBCQnJnSW4+V2tCWDVbXkpfdGspKnE6ZkUmYiE+LGFuaDFBS3BhJSg1SlttNGtGbkcqRUxfYzo8TTpBXlFiMHNQOzVtVDxvSGpFRj4jc0IpdCpGKkZdMWlyQ2oqQHBjJlJkMkIjNkpcTC4vay5ZdEFwU2ljU3R1YStGbmVwN1pxS1o8RUVdP2w1Zzw3WzA7aTwlSTReWUBoMnFeUTc1O2RzWzoiNFplW2FobGMzK3JoWSlCNzdqK2JFP2hdS0w+L2VHWz9RUVVmY1crRjkuTjddOHQzYkJrZDUpPidWKTF0LjVUYDxDVDgiXj0nQyhQWGYyLCxmTzVVVidoK3RDW1g+c0tKKDVtLDJ1fj5lbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCAxMQowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwNjEgMDAwMDAgbiAKMDAwMDAwMDEwMiAwMDAwMCBuIAowMDAwMDAwMjA5IDAwMDAwIG4gCjAwMDAwMDAzMjEgMDAwMDAgbiAKMDAwMDAwMDUyNCAwMDAwMCBuIAowMDAwMDAwNzI4IDAwMDAwIG4gCjAwMDAwMDA3OTYgMDAwMDAgbiAKMDAwMDAwMTEyNCAwMDAwMCBuIAowMDAwMDAxMTg5IDAwMDAwIG4gCjAwMDAwMDMzMzkgMDAwMDAgbiAKdHJhaWxlcgo8PAovSUQgCls8MGRhZTcyOWFkYWQ4NTEyZGUwNTQ1MmZjYzVjYTE4MDg+PDBkYWU3MjlhZGFkODUxMmRlMDU0NTJmY2M1Y2ExODA4Pl0KJSBSZXBvcnRMYWIgZ2VuZXJhdGVkIFBERiBkb2N1bWVudCAtLSBkaWdlc3QgKG9wZW5zb3VyY2UpCgovSW5mbyA3IDAgUgovUm9vdCA2IDAgUgovU2l6ZSAxMQo+PgpzdGFydHhyZWYKNDgyNQolJUVPRgo=" download="Enio-Santana-CV.pdf">Baixar CV (PDF)</a>
+          <a class="btn btn-outline" href="https://www.linkedin.com/in/enio-santana/" target="_blank" rel="noopener">Seguir no LinkedIn ↗</a>
+        </div>
       </div>
     </div>
   </section>
@@ -2871,6 +2970,12 @@
       de graduação em Arquitetura. Cada card resume o setor, o tipo de atuação e o que foi
       feito — toque em “Ver detalhes” para abrir o projeto completo.</p>
 
+      <div class="project-search reveal" id="projectSearchWrap">
+        <label for="projectSearch">Buscar projeto</label>
+        <input id="projectSearch" type="search" autocomplete="off"
+          placeholder="Ex.: Shopee, embalagens, ads, TFG…"
+          aria-describedby="filterStatus">
+      </div>
       <div class="project-filters reveal" id="projectFilters" role="group" aria-label="Filtrar projetos por canal">
         <button type="button" class="filter-btn active" data-filter="todos" aria-pressed="true">Todos</button>
         <button type="button" class="filter-btn" data-filter="shopee" aria-pressed="false">Shopee</button>
@@ -3068,6 +3173,9 @@
         </article>
 
       </div>
+
+      <p class="projects-empty" id="projectsEmpty" hidden>Nenhum projeto encontrado com
+      esse filtro e essa busca. <button type="button" class="link-btn" id="projectsReset">Limpar filtro e busca</button></p>
 
       <div class="project-detail" id="detail-tecidos-shopee" hidden>
         <a class="back-link" href="#projetos">← Voltar aos projetos</a>
@@ -5702,6 +5810,22 @@
   <section class="section">
     <div class="wrap">
       <h2 class="black reveal" tabindex="-1" data-page-title>Trajetória<span class="dot">.</span></h2>
+      <div class="career reveal" aria-label="Linha do tempo da carreira">
+        <ol class="career-track">
+          <li><span class="career-when">2017–2019</span>
+            <strong>Vendedor</strong><span>Lojas Marisa</span></li>
+          <li><span class="career-when">2019–2020</span>
+            <strong>Proprietário de loja</strong><span>Loja de variedades — seller na prática</span></li>
+          <li><span class="career-when">2020–2021</span>
+            <strong>Analista de Mercado Livre</strong><span>Operação de marketplace</span></li>
+          <li><span class="career-when">2021–2022</span>
+            <strong>Consultor de marketplaces</strong><span>SellerOn</span></li>
+          <li><span class="career-when">2021–2024</span>
+            <strong>Analista de e-commerce</strong><span>CompraMais</span></li>
+          <li class="career-now"><span class="career-when">2024–atual</span>
+            <strong>Analista de e-commerce</strong><span>Super Embalagem — sênior desde jan/2025</span></li>
+        </ol>
+      </div>
       <h3 class="exp-group reveal">Experiências formais</h3>
       <div class="timeline reveal">
         <div class="job">
@@ -5802,6 +5926,137 @@
 
 </div>
 
+
+<div class="page" id="anotacoes" data-page="anotacoes">
+  <!-- ANOTAÇÕES -->
+  <section class="section">
+    <div class="wrap">
+      <div id="notesList">
+        <h2 class="reveal" tabindex="-1" data-page-title>Anotações<span class="dot">.</span></h2>
+        <p class="lead reveal">Textos curtos sobre o que aprendi operando marketplaces —
+        ads, precificação e a rotina da operação. Sem fórmula mágica: o que funciona no
+        dia a dia, com número acompanhado de perto.</p>
+        <div class="notes-grid">
+          <article class="note-card reveal">
+            <span class="project-tag">Mídia paga</span>
+            <h3>Ads no Mercado Livre: ACOS não é meta, é termômetro</h3>
+            <p>Antes de subir a verba, o anúncio precisa estar pronto — e o teto do ACOS
+            quem define é a margem, não o concorrente.</p>
+            <p class="note-meta">por Enio Santana</p>
+            <a class="btn mini-btn" href="#anotacoes/ads-mercado-livre">Ler anotação</a>
+          </article>
+          <article class="note-card reveal">
+            <span class="project-tag">Precificação</span>
+            <h3>Precificar é proteger a margem, não só vender mais</h3>
+            <p>Preço baixo sem conta vira prejuízo com volume. Curva ABC, custo completo e
+            promoção só onde a margem aguenta.</p>
+            <p class="note-meta">por Enio Santana</p>
+            <a class="btn mini-btn" href="#anotacoes/precificacao">Ler anotação</a>
+          </article>
+          <article class="note-card reveal">
+            <span class="project-tag">Operação</span>
+            <h3>Operação de marketplaces: a rotina que sustenta a venda</h3>
+            <p>Catálogo, estoque, reputação e SAC: o que parece bastidor é o que decide se
+            a loja continua vendendo amanhã.</p>
+            <p class="note-meta">por Enio Santana</p>
+            <a class="btn mini-btn" href="#anotacoes/operacao-marketplaces">Ler anotação</a>
+          </article>
+        </div>
+      </div>
+
+      <article class="note-article" id="note-ads-mercado-livre" hidden>
+        <a class="back-link" href="#anotacoes">← Voltar às anotações</a>
+        <span class="project-tag">Mídia paga</span>
+        <h3 tabindex="-1" data-article-title>Ads no Mercado Livre: ACOS não é meta, é termômetro</h3>
+        <p class="note-meta">por Enio Santana</p>
+        <p>Quando alguém me mostra uma campanha e pergunta “o ACOS está bom?”, minha
+        primeira resposta é outra pergunta: bom em relação a quê? ACOS é a relação entre o
+        que você investiu em ads e a receita que esses anúncios geraram. Ele não é uma
+        meta universal — é um termômetro. E termômetro só faz sentido quando você sabe qual
+        temperatura o seu negócio aguenta.</p>
+        <h4>O teto quem define é a margem</h4>
+        <p>Se um produto tem margem bruta apertada, um ACOS que seria confortável para
+        outro seller pode comer o lucro inteiro. Por isso, antes de pensar em verba, eu
+        calculo a margem produto a produto: custo, taxas do canal, frete e impostos. É
+        dessa conta que sai o ACOS máximo aceitável de cada anúncio — e é ela que separa
+        campanha que escala de campanha que só gira dinheiro.</p>
+        <h4>Anúncio pronto antes da verba</h4>
+        <p>Ads amplifica o que já existe. Se a foto está fraca, o título não diz o que o
+        cliente procura ou o preço está fora da prateleira, o investimento só compra clique
+        caro. Na prática, reviso catálogo, fotos, vídeos e SKUs antes de acelerar a mídia —
+        foi assim, por exemplo, no case da empresa de variedades em Mercado Livre, Shopee e
+        Amazon: catálogo revisado primeiro, e o retorno sobre ads chegou a ROAS de 10,7x no
+        período.</p>
+        <h4>Leia o conjunto, não o número solto</h4>
+        <p>ACOS baixo com volume caindo pode ser sinal de campanha tímida demais; ACOS um
+        pouco maior, com faturamento e margem crescendo, pode ser o melhor negócio. Eu
+        acompanho ACOS junto de ROAS, da participação da receita de ads no faturamento
+        total e da margem do período. Número acompanhado de perto, ajuste rápido no que não
+        vende — é isso que mantém a mídia pagando a conta.</p>
+        <p class="note-sign">— Enio Santana, analista sênior de e-commerce e marketplaces.</p>
+      </article>
+
+      <article class="note-article" id="note-precificacao" hidden>
+        <a class="back-link" href="#anotacoes">← Voltar às anotações</a>
+        <span class="project-tag">Precificação</span>
+        <h3 tabindex="-1" data-article-title>Precificar é proteger a margem, não só vender mais</h3>
+        <p class="note-meta">por Enio Santana</p>
+        <p>Baixar o preço é a alavanca mais rápida para vender mais — e a mais perigosa.
+        Sem a conta completa, a loja vende, comemora o volume e descobre no fim do mês que
+        trabalhou de graça. Precificação, para mim, é o equilíbrio entre ser competitivo na
+        prateleira e proteger a margem que mantém a operação de pé.</p>
+        <h4>A conta completa, sempre</h4>
+        <p>Preço de venda não é custo mais uma porcentagem no chute. Entram na conta o custo
+        do produto, as taxas do marketplace, o frete, os impostos e o custo da mídia que
+        traz a venda. Só depois disso dá para saber quanto sobra — e quanto de desconto ou
+        de campanha aquele produto realmente aguenta.</p>
+        <h4>Curva ABC para decidir onde mexer</h4>
+        <p>Nem todo produto merece o mesmo esforço. Com a curva ABC, separo o que gira e
+        sustenta o faturamento do que só ocupa prateleira. Oferta relâmpago e campanha
+        promocional vão para a curva A, onde o desconto volta em volume; nos demais itens,
+        o trabalho é foto, anúncio e preço justo — sem sangrar margem.</p>
+        <p>Foi esse o caminho no case de tecidos e decoração na Shopee: curva ABC,
+        campanhas nas ofertas certas, melhoria das fotos e ajustes de preço com foco em
+        margem. O resultado foi vender mais e ganhar mais por venda — faturamento médio
+        mensal 45% maior, pedidos 55% maiores e margem de 3 a 7 pontos percentuais acima.
+        Preço bem feito não é o menor da prateleira: é o que vende e deixa margem.</p>
+        <p class="note-sign">— Enio Santana, analista sênior de e-commerce e marketplaces.</p>
+      </article>
+
+      <article class="note-article" id="note-operacao-marketplaces" hidden>
+        <a class="back-link" href="#anotacoes">← Voltar às anotações</a>
+        <span class="project-tag">Operação</span>
+        <h3 tabindex="-1" data-article-title>Operação de marketplaces: a rotina que sustenta a venda</h3>
+        <p class="note-meta">por Enio Santana</p>
+        <p>Quem vê a loja vendendo enxerga anúncio e preço. Quem opera sabe que, por trás,
+        existe uma rotina que decide se amanhã a loja continua vendendo: catálogo
+        atualizado, estoque conferido, reputação cuidada e cliente respondido. Operação de
+        marketplaces é esse bastidor funcionando todos os dias.</p>
+        <h4>Reputação é ativo</h4>
+        <p>Em marketplace, reputação não é vaidade: é visibilidade. Atraso de postagem,
+        cancelamento e reclamação sem resposta derrubam a exposição dos anúncios — e aí
+        nem ads resolve. SAC rápido, prazo cumprido e problema resolvido antes de virar
+        reclamação são parte da estratégia de vendas, não tarefa administrativa.</p>
+        <h4>Estoque e ERP em dia</h4>
+        <p>Vender o que não tem é o erro mais caro da operação: gera cancelamento, reclamação
+        e perda de reputação. Por isso o controle de estoque no ERP — no meu dia a dia,
+        Bling e Magis5 — precisa estar integrado aos canais e conferido com frequência.
+        Nos cases que operei, revisar estoque, SKUs e catálogo foi sempre um dos primeiros
+        passos antes de escalar mídia.</p>
+        <h4>Multicanal sem perder o controle</h4>
+        <p>Estar em Mercado Livre, Shopee, Amazon e Magalu aumenta o alcance, mas também a
+        complexidade: cada canal tem taxa, regra e comportamento próprios. A saída é
+        processo e dado: rotina clara por canal, relatórios de BI acompanhando vendas e
+        margem, e automação tirando o trabalho repetitivo da frente. No case da empresa de
+        variedades começada do zero, a operação em quatro marketplaces chegou a 8.011
+        vendas no período — com a Shopee concentrando 86% do faturamento, o que também
+        ensina: concentrar onde vende, sem abandonar os outros canais.</p>
+        <p class="note-sign">— Enio Santana, analista sênior de e-commerce e marketplaces.</p>
+      </article>
+    </div>
+  </section>
+</div>
+
 <div class="page" id="contato" data-page="contato">
 <footer class="contato-page">
   <div class="wrap">
@@ -5809,8 +6064,10 @@
     <p class="lead reveal">Quer falar de marketplaces, e-commerce ou uma oportunidade?
     Me chama no LinkedIn ou por e-mail.</p>
     <div class="foot-actions reveal">
-      <a class="btn" href="https://www.linkedin.com/in/enio-santana" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="btn" href="https://www.linkedin.com/in/enio-santana/" target="_blank" rel="noopener">LinkedIn ↗</a>
       <a class="btn ghost" href="mailto:enio.santanafs@gmail.com">enio.santanafs@gmail.com</a>
+      <a class="btn ghost" href="mailto:enio.santanafs@gmail.com?subject=Agendar%20uma%20conversa%20%E2%80%94%20portf%C3%B3lio&amp;body=Ol%C3%A1%2C%20Enio!%0A%0AGostaria%20de%20agendar%20uma%20conversa.%20Seguem%20alguns%20hor%C3%A1rios%20que%20funcionam%20para%20mim%3A%0A%0A-%20%0A-%20%0A%0AO%20assunto%20%C3%A9%3A%20">Agendar uma conversa</a>
+      <a class="btn ghost" href="data:application/octet-stream;base64,JVBERi0xLjQKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAovQmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEgL1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMgOSAwIFIgL01lZGlhQm94IFsgMCAwIDU5NS4yNzU2IDg0MS44ODk4IF0gL1BhcmVudCA4IDAgUiAvUmVzb3VyY2VzIDw8Ci9Gb250IDEgMCBSIC9Qcm9jU2V0IFsgL1BERiAvVGV4dCAvSW1hZ2VCIC9JbWFnZUMgL0ltYWdlSSBdCj4+IC9Sb3RhdGUgMCAvVHJhbnMgPDwKCj4+IAogIC9UeXBlIC9QYWdlCj4+CmVuZG9iago1IDAgb2JqCjw8Ci9Db250ZW50cyAxMCAwIFIgL01lZGlhQm94IFsgMCAwIDU5NS4yNzU2IDg0MS44ODk4IF0gL1BhcmVudCA4IDAgUiAvUmVzb3VyY2VzIDw8Ci9Gb250IDEgMCBSIC9Qcm9jU2V0IFsgL1BERiAvVGV4dCAvSW1hZ2VCIC9JbWFnZUMgL0ltYWdlSSBdCj4+IC9Sb3RhdGUgMCAvVHJhbnMgPDwKCj4+IAogIC9UeXBlIC9QYWdlCj4+CmVuZG9iago2IDAgb2JqCjw8Ci9QYWdlTW9kZSAvVXNlTm9uZSAvUGFnZXMgOCAwIFIgL1R5cGUgL0NhdGFsb2cKPj4KZW5kb2JqCjcgMCBvYmoKPDwKL0F1dGhvciAoRW5pbyBTYW50YW5hKSAvQ3JlYXRpb25EYXRlIChEOjIwMjYxMjIyMDMzMTQ3KzAwJzAwJykgL0NyZWF0b3IgKFwodW5zcGVjaWZpZWRcKSkgL0tleXdvcmRzICgpIC9Nb2REYXRlIChEOjIwMjYxMjIyMDMzMTQ3KzAwJzAwJykgL1Byb2R1Y2VyIChSZXBvcnRMYWIgUERGIExpYnJhcnkgLSBcKG9wZW5zb3VyY2VcKSkgCiAgL1N1YmplY3QgKEFuYWxpc3RhIFNcMzUybmlvciBkZSBFLWNvbW1lcmNlICYgTWFya2V0cGxhY2VzKSAvVGl0bGUgKEVuaW8gU2FudGFuYSBcMjA0IEN1cnJcMzU1Y3VsbykgL1RyYXBwZWQgL0ZhbHNlCj4+CmVuZG9iago4IDAgb2JqCjw8Ci9Db3VudCAyIC9LaWRzIFsgNCAwIFIgNSAwIFIgXSAvVHlwZSAvUGFnZXMKPj4KZW5kb2JqCjkgMCBvYmoKPDwKL0ZpbHRlciBbIC9BU0NJSTg1RGVjb2RlIC9GbGF0ZURlY29kZSBdIC9MZW5ndGggMjA1OQo+PgpzdHJlYW0KR2IhO2Q5aUtlOyZBQFpjcVFPY3IpXkZ1LFMnciI5aDpgUGwjWipQVzEuWW4yNysrJT5mcUohJnBbdVVuQVYxZV9VZ091VCNZVXFhbVxiTzRdJmYnNE8oXEtpImpzcXQzcklHT2NfcChgSChibyJvYmo8LG1zV21cKCtXblBNMjIpV1VFZzI7NW9iNl0mIXBSQl9CYigmKi5sNlJMMURXWDBdb2U6QEIiY29URFknbiM7MDZLU1gpbXNQcGdFRk1Eb1gqOChZTkdGcyQ3IkNzLTU1ZmxHPmJpJ2I1LyhVSTkkYHEwI01RbEonKTpcKkZXLUliKzA3QldYb2QrJkNzX1xHUCxVc2pycShQT11GVWdOQT0wVjtvPmJzYStfPm9bKlhvKFc4RmZiVC4qLzQtUzdTRCEnWj5mPlBSSSw/bygkdWU/PDFxaEtVQGRrZXAncUwuaVdpSjxoPm5DLzJIUXRhTVJmQTBoaWNNMSlubz1AIlVfIyMiJkZqN0c3bTUwP11xT0UjbyosSDYrJVEjK0EnaUQhcSxxPTBqQkUtcEgsc1MuKDFuWEVGZU1NbSpYLVBGLnQocyE9PWVWQldrUCVbMyhjRHBEYGYkPTQyMTU9RzJhOUVoc29xXSg7OG8nTiszcTlNUEQhLEs6IjprZysyUkgiYmVcNCVZYig1YW0hUitoSnExJnJGRVZJYkMnJGNiOWBYRl1oO01RTUIpYlhpaFdwNnApSURyMURyKSJBMT9rJ1xgO0BSPixEKEFLISxlLzpbTW1UUSVpJWwpai0mOC9HZDpmMGJtXi1oZTRLXDVwczcyKVkkK2xNVz9PTT9FMjFgUUlqaD1DVksiL2BnVzA8MCRTWjUsTXU5ZmpJRStPQVYqPDUnP0slK2FeQXFeOF4ocjE4NkdIX11Wai8kWjo3SCFYNS49UF1zQkU7Um5POW1HZFUvXyZfal9Va1E9a0I5W2ZEdSlbU15gbERfX2xcLklQPjhKOipVTGpYcTpCLj1RQCgxcUNxbD0kW1ZHZlJIaE9mXHUnSydOU2xMYmNuMUtvKk9XQzRIZ1YqdUpRMFZLW04iTWJJKGlQVipgW2lXdTMpUjdYRUQmSHVtS048JWhFRCwwX15TQj4kY0M8bDdvZlo6P2ZVampjcCtAcDE3bEVVVkg2b2JTZV5KJUtoRGgtPj5XYG8vPVNjaCNUI2xwaXNdXUpxSSUmMVQqUC9RMVhXYE5TM2U+PFJnOG88QjZScklQcmJiVlI0U2QqVCdQTikzVWhDNHFOLjc3a0I9QjFYNzhEMSpkNy5KXC1HSGczMUohdDNuKD4rJzUjO1g8NmNmM051RmcnMV5saFVmc1JNOjcvQ0tsRHVKRW48YEErRmlfRjMvV1UuMjw3QnIjM2NTVSRxaipKb2AnZzZSWTA6Sy89UlwtRFsxRm8zWGReZ19gTDpDYEhWZnFbPmFNcyUvNmIhMSVpOFNDJV1fMmtVbSRmZEYlQC5vKlVvcEtgbWZbanBFaGxhVE9FRiItclheJTc1YDA7MV1BRFBhSyI+XlJdIk1rZiZXMGhaKGxVbyRyTiRvWjdIVixrUmVbNihbNWBQTCcmW0AuU2o4XCRcQGtxKEVvOzcyUUxmIVRBXk5fZkxWLWshX08nalI5akEhUTNcLF9KYTw8XVMpLTdwYSpOLEM1aTRxXkQmUW0ycilTNV9IOkM+PFZSNUJGMkNSLDAvTVhQRCEiPTpsXDVTXjEhUnAmMWs9cDg3Ym1zMXBPZkBYVTxXNlM/P1QySllpLDlqU1olNiQjIW5jWzhFWy4qdDdrOlJtcDYoOlArI0lcTkUqamlfKD1mZ2MoUzRVYFxFMihTSSd0XzgoT3BDK1dZWlA+MktyJz4kRURFVT5TTnImZmo6Wj1bIVs5OFkva1xEPj1DSGgpS01GdDsjW10zWUl0aThjZXAwbi5HNi86OjExY0xkWXJDRyhSL1JFNEdVM0E2PHE9XzVqMyJTRHJJPlwzTUxvXUFUOG9TK3JebVBDTy4/UTcuRnE1VUZ1T1shaDVTQHFJXyFRXkVNQURWOUw4YkBmK08jUSM2Yj5JVEEqLVIuJE8zLnFSZzEiKVMxS1VZPWdXLnQ/QEpZITVNQF07XlZOI1c0bThTOlBoMUZFcW9oLi4lV2FPYyFWXkdoN0BsTzFeRCVFM3NjbCQ+Ij9EL1BsYElnb2NkaDZVYzYxMFlDTDo6OCpAOF0iKTYtJkhASUFFVSowPDpyXDhVNFkma3VhISRDNVQjSWNYUGxFSTRVdCcyUlA2ZDgjcTNHZj1qJWslR1RMQW80Y1poKS83UTldbm0lP0RHLXFXXVgwYjsxYmpFKSliIk8qJSpldWhoTkRLKmswck8+OTA8SltYYTJQZElBIS1iYipUU1s2Q0MqLFw8NWJDPEhGKWtPYDBEcV0wald1LS03WlhpajwpSz5Jak85K1Z1KjIwL3A/bmdVRjhGPWEtVXFEOVFgVGlXXT0qRSRQXnVFb1xBZkNbXF0uLjthZnMlIVpPYC1CMm8zP1dCZDRcVUIlVjpsL1B1alNcaVkoPTg9ViZebkJUQVtFP0s9azEjZWxGRkAxYiVBKjpUMWNMVjxCUnVwUVJIVFxxOmFvRzMuTy0yUGQhV0tiP24pLj8iXVA3ST9eR05bYlhlR2RfS2piMUpAOlNWP3QkKmRiLGhXQU4/dEluNXMpVVNJT1MsN1xPPSxQNzRobSYrVkQkVzt+PmVuZHN0cmVhbQplbmRvYmoKMTAgMCBvYmoKPDwKL0ZpbHRlciBbIC9BU0NJSTg1RGVjb2RlIC9GbGF0ZURlY29kZSBdIC9MZW5ndGggMTM5NAo+PgpzdHJlYW0KR2F1YFI5aUwoMyZBQFpjcVFOcjhObHRPajVLTVVdUS5dVV8jKTRDRWIhanIsUidBNGZnIkAoU0lfMC89JU51OEllLmR1TzxiLzMsV1ZjP2UxW3NuT20vTmpdMzE3UzAoQyYqPWFYc2E0JTpGMmRVV01CMSpwWmpdT1crYy0hSjw/PWd1QmVsXC47cW5wOWdMXFhYbl9KSyldWE9JSS5Ock1zckJTbTpVNDA/ZDwoWFRMZzRCQ0krKilLMkdLW0JgdDRFXidnTFI8MkBzWGJrR1ZXTz8qdVFLKEVmUFYkI2E+PENtSzBMNHNrT2pXUj1jQEliZHNxTShVYChscyg9UWo0NXVXdFckMCovIl9CNFMvbHBGJ3JtcUppOThGQGNKNW5DP2QmJG82Q2AsP0JrKDRHaW5lVSgnKyFhN0ZwNFBscyZLYSRzJVUkcUFsNlUha09LaFNeSkJGOTBqY2UpJVRpUGspK2FsQnBDVGExKU0qXFdGYDJSV1BHR08vTz8yUCFFIUo7Sk5JPz1FbmhsOEpFIih1V08iWT82Kl4hNjdNOF9QPjMxcSY4NWxSRTdhZ3FtcT9nIWdYSVEkaC9Kamk+JS8zakRcNWk3LVIuMmsoVishP0JCNTY1MFQ1Ly8wXVopTFBMP2gnU0xSdVtQbVU1VjRiY1JmXy9JR1kzJE4xaEpUVERYO1xPNzFyMHAsVVVIJVgvNCNPW1gtRjktU0olaz05bGcuPjx0JjlsXS9sO2YpSEhzL0trXEByckNCcE8kPl1VVSJSMCtyJiswaTw+ckpKQnVDQVNFUWNIJW5VVjxJblk3YSVLQjUyamRVWU9tKW9MUzBhbURxKWFmTCgoIkgrO1lhdVZrTyNZaUVXLT9SX0xpWT9qbW81cjVnKCFJRjlVVD0kZEZCbU1uRTEjOiE1SytYQDFgP2dqZEpOITZCN281VWFdUjhMOj8kUGZlW2hKcSU1XGhWVFpnYCtianVsJUxaZUpcXE1ELFQpQUthKzxKalAkZVxvMD82bmcxPCUvLS9YImFwcVxCVnFSLWhZQl5MJGhocjRTOUkuKlAnUFw8LmhgSDtRKVJXMFk+PEM+T05HR2haVTtzMWMhdEtdJShGRmtFZWdXP20tYDNhL0k/N1N0Uio0R2FbW09mKzZbOWRWJ245JVlUaFliY1F0K0licDduUjVCP2QsbipeaDUkZVxQO0wvWE1AQSZDYW0zMi84VSRNMCEuaSVeLSE2Z0dbMjIwKU5kZnQ9ZzdLQ29qWyxdUXBAWCpCWW5KW2ZbWVcjI10laS1rX1YlLTBnaj9va2ZDSFZQKmsqa2FDbEgsImgmX2cnJS47Ji5RPW1ZYkdobWlcQ2hpcV8/VyEwPjJOY1IpUWVJZD9KVG5aTzVAZSddLCpEI29vdE8oVUtBR0BFWmR0cFFVYDs/cXBCJlhfPjBcazxYV1oiVzJHa0ghZl1zPixvKlJHVGJoJXBwS3E6W19EciRkOUcxOjB1UkBCQnJnSW4+V2tCWDVbXkpfdGspKnE6ZkUmYiE+LGFuaDFBS3BhJSg1SlttNGtGbkcqRUxfYzo8TTpBXlFiMHNQOzVtVDxvSGpFRj4jc0IpdCpGKkZdMWlyQ2oqQHBjJlJkMkIjNkpcTC4vay5ZdEFwU2ljU3R1YStGbmVwN1pxS1o8RUVdP2w1Zzw3WzA7aTwlSTReWUBoMnFeUTc1O2RzWzoiNFplW2FobGMzK3JoWSlCNzdqK2JFP2hdS0w+L2VHWz9RUVVmY1crRjkuTjddOHQzYkJrZDUpPidWKTF0LjVUYDxDVDgiXj0nQyhQWGYyLCxmTzVVVidoK3RDW1g+c0tKKDVtLDJ1fj5lbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCAxMQowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwNjEgMDAwMDAgbiAKMDAwMDAwMDEwMiAwMDAwMCBuIAowMDAwMDAwMjA5IDAwMDAwIG4gCjAwMDAwMDAzMjEgMDAwMDAgbiAKMDAwMDAwMDUyNCAwMDAwMCBuIAowMDAwMDAwNzI4IDAwMDAwIG4gCjAwMDAwMDA3OTYgMDAwMDAgbiAKMDAwMDAwMTEyNCAwMDAwMCBuIAowMDAwMDAxMTg5IDAwMDAwIG4gCjAwMDAwMDMzMzkgMDAwMDAgbiAKdHJhaWxlcgo8PAovSUQgCls8MGRhZTcyOWFkYWQ4NTEyZGUwNTQ1MmZjYzVjYTE4MDg+PDBkYWU3MjlhZGFkODUxMmRlMDU0NTJmY2M1Y2ExODA4Pl0KJSBSZXBvcnRMYWIgZ2VuZXJhdGVkIFBERiBkb2N1bWVudCAtLSBkaWdlc3QgKG9wZW5zb3VyY2UpCgovSW5mbyA3IDAgUgovUm9vdCA2IDAgUgovU2l6ZSAxMQo+PgpzdGFydHhyZWYKNDgyNQolJUVPRgo=" download="Enio-Santana-CV.pdf">Baixar CV (PDF)</a>
     </div>
     <form class="contact-form reveal" id="contactForm"
       action="mailto:enio.santanafs@gmail.com" method="post" enctype="text/plain">
@@ -5845,7 +6102,18 @@
 /* ===== Navegação por páginas internas (hash routing) ===== */
 (function(){
   "use strict";
-  var PAGES = ["inicio","sobre","resultados","projetos","experiencia","contato"];
+  var PAGES = ["inicio","sobre","resultados","projetos","experiencia","anotacoes","contato"];
+  var ARTICLES = {"anotacoes/ads-mercado-livre":"note-ads-mercado-livre",
+                  "anotacoes/precificacao":"note-precificacao",
+                  "anotacoes/operacao-marketplaces":"note-operacao-marketplaces"};
+  var PAGE_TITLES = {
+    inicio: "Enio Santana \u2014 Especialista S\u00eanior em E-commerce e Marketplaces | Mercado Livre, Shopee, Amazon e Magalu",
+    sobre: "Sobre \u2014 Enio Santana",
+    resultados: "Resultados \u2014 Enio Santana",
+    projetos: "Projetos \u2014 Enio Santana",
+    experiencia: "Experi\u00eancia \u2014 Enio Santana",
+    anotacoes: "Anota\u00e7\u00f5es \u2014 Enio Santana",
+    contato: "Contato \u2014 Enio Santana"};
   var DETAILS = {"projetos/tecidos-shopee":"detail-tecidos-shopee",
                  "projetos/embalagens-multicanal":"detail-embalagens-multicanal",
                  "projetos/utensilios-domesticos-multicanal":"detail-utensilios-domesticos-multicanal",
@@ -5881,7 +6149,7 @@
   });
   navLinks.forEach(function(a){ a.addEventListener("click", closeMenu); });
 
-  function showPage(page, detailId, anchorEl){
+  function showPage(page, detailId, anchorEl, articleId){
     PAGES.forEach(function(p){ pages[p].classList.toggle("active", p === page); });
     document.body.setAttribute("data-page", page);
     navLinks.forEach(function(a){
@@ -5902,6 +6170,31 @@
     if (list) list.hidden = showingDetail;
     var filters = document.getElementById("projectFilters");
     if (filters) filters.hidden = showingDetail;
+    var searchWrap = document.getElementById("projectSearchWrap");
+    if (searchWrap) searchWrap.hidden = showingDetail;
+    var emptyMsg = document.getElementById("projectsEmpty");
+    if (emptyMsg && showingDetail) emptyMsg.hidden = true;
+    /* lista de anotacoes x artigo aberto */
+    var showingArticle = false;
+    Object.keys(ARTICLES).forEach(function(key){
+      var el = document.getElementById(ARTICLES[key]);
+      var on = ARTICLES[key] === articleId;
+      if (el) el.hidden = !on;
+      if (on) showingArticle = true;
+    });
+    var notesList = document.getElementById("notesList");
+    if (notesList) notesList.hidden = showingArticle;
+    /* titulo da aba por pagina/case/artigo (URL propria compartilhavel) */
+    var title = PAGE_TITLES[page] || PAGE_TITLES.inicio;
+    if (detailId){
+      var dt = document.querySelector("#" + detailId + " [data-detail-title]");
+      if (dt) title = dt.textContent.trim() + " \u2014 Enio Santana";
+    } else if (articleId){
+      var at = document.querySelector("#" + articleId + " [data-article-title]");
+      if (at) title = at.textContent.trim() + " \u2014 Anota\u00e7\u00f5es de Enio Santana";
+    }
+    document.title = title;
+    if (window.__trackPageview) window.__trackPageview(page, detailId, articleId);
 
     closeMenu();
     if (anchorEl){
@@ -5919,7 +6212,9 @@
     }
     if (!firstRoute){
       var target = null;
-      if (detailId){
+      if (articleId){
+        target = document.querySelector("#" + articleId + " [data-article-title]");
+      } else if (detailId){
         target = document.querySelector("#" + detailId + " [data-detail-title]") ||
                  document.querySelector("#" + detailId + " h3");
       } else if (!anchorEl){
@@ -5939,6 +6234,7 @@
     if (!hash){ showPage("inicio"); return; }
     if (PAGES.indexOf(hash) !== -1){ showPage(hash); return; }
     if (DETAILS[hash]){ showPage("projetos", DETAILS[hash]); return; }
+    if (ARTICLES[hash]){ showPage("anotacoes", null, null, ARTICLES[hash]); return; }
     /* âncora interna conhecida (ex.: #servicos, #como-trabalho, #destaques):
        abre a página que a contém e rola até ela */
     var el = document.getElementById(hash);
@@ -6977,43 +7273,83 @@
   "use strict";
   var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  /* filtros: mostra só os projetos do canal escolhido, sem recarregar */
+  /* filtros por canal + busca por texto, combinados, sem recarregar */
   var filterBox = document.getElementById("projectFilters");
   var status = document.getElementById("filterStatus");
+  var searchInput = document.getElementById("projectSearch");
+  var emptyMsg = document.getElementById("projectsEmpty");
   if (filterBox){
     var buttons = Array.prototype.slice.call(filterBox.querySelectorAll(".filter-btn"));
     var cards = Array.prototype.slice.call(
       document.querySelectorAll("#projectList .mini-card"));
+    var activeFilter = "todos";
+    function normalize(s){
+      return (s || "").toLowerCase()
+        .normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+    }
+    cards.forEach(function(card){
+      card.setAttribute("data-search", normalize(card.textContent));
+    });
+    function applyFilters(animate){
+      var query = normalize(searchInput ? searchInput.value.trim() : "");
+      var terms = query ? query.split(/\s+/) : [];
+      var shown = 0;
+      cards.forEach(function(card){
+        var channels = (card.getAttribute("data-channels") || "").split(" ");
+        var byChannel = activeFilter === "todos" ||
+          channels.indexOf(activeFilter) !== -1;
+        var haystack = card.getAttribute("data-search") || "";
+        var bySearch = terms.every(function(t){
+          return haystack.indexOf(t) !== -1;
+        });
+        var show = byChannel && bySearch;
+        card.hidden = !show;
+        if (show){
+          shown++;
+          card.classList.add("in");
+          if (animate && !reduced){
+            card.classList.remove("just-filtered");
+            void card.offsetWidth;
+            card.classList.add("just-filtered");
+          }
+        }
+      });
+      if (emptyMsg) emptyMsg.hidden = shown !== 0;
+      if (status){
+        status.textContent = shown === 0
+          ? "Nenhum projeto encontrado."
+          : shown === 1 ? "1 projeto exibido."
+          : shown + " projetos exibidos.";
+      }
+    }
     buttons.forEach(function(btn){
       btn.addEventListener("click", function(){
-        var filter = btn.getAttribute("data-filter");
+        activeFilter = btn.getAttribute("data-filter");
         buttons.forEach(function(b){
           var on = b === btn;
           b.classList.toggle("active", on);
           b.setAttribute("aria-pressed", on ? "true" : "false");
         });
-        var shown = 0;
-        cards.forEach(function(card){
-          var channels = (card.getAttribute("data-channels") || "").split(" ");
-          var show = filter === "todos" || channels.indexOf(filter) !== -1;
-          card.hidden = !show;
-          if (show){
-            shown++;
-            card.classList.add("in");
-            if (!reduced){
-              card.classList.remove("just-filtered");
-              void card.offsetWidth;
-              card.classList.add("just-filtered");
-            }
-          }
-        });
-        if (status){
-          status.textContent = shown === 1
-            ? "1 projeto exibido."
-            : shown + " projetos exibidos.";
-        }
+        applyFilters(true);
       });
     });
+    if (searchInput){
+      searchInput.addEventListener("input", function(){ applyFilters(false); });
+    }
+    var resetBtn = document.getElementById("projectsReset");
+    if (resetBtn){
+      resetBtn.addEventListener("click", function(){
+        if (searchInput) searchInput.value = "";
+        activeFilter = "todos";
+        buttons.forEach(function(b){
+          var on = b.getAttribute("data-filter") === "todos";
+          b.classList.toggle("active", on);
+          b.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+        applyFilters(true);
+        if (searchInput) searchInput.focus();
+      });
+    }
   }
 
   /* formulário: abre o e-mail do Enio já preenchido (site estático) */
@@ -7074,6 +7410,483 @@
     .case-positives ul{grid-template-columns:1fr}
   }
 </style>
+<style>
+  /* ===== melhorias: por que eu, linha do tempo, ferramentas, busca,
+         anotações, compartilhar, gráficos em tela cheia, acessibilidade ===== */
+
+  /* pular para o conteúdo (teclado) */
+  .skip-link{position:fixed;left:16px;top:-80px;z-index:100;background:#111111;color:#ffffff;
+    font-family:var(--display);font-weight:800;padding:12px 20px;text-decoration:none;
+    transition:top .2s}
+  .skip-link:focus{top:16px;outline:3px solid var(--teal);outline-offset:2px}
+
+  /* contraste: texto pequeno em teal escuro no tema claro (WCAG AA) */
+  .project-tag,.mini-role,.shortcut-go,.counter,.hero-eyebrow,
+  .back-link,.job-link,.exp-group,.job .when,.tl-when,
+  .ads-funnel-head span,.variedades-platform-head span,
+  .am-axis span.active,.case-actions h4{color:#00796F}
+  .btn{background:#00796F;border-color:#00796F}
+  .btn:hover{background:#111111;border-color:#111111}
+  .btn-gold{background:#00796F;border-color:#00796F}
+  .btn-gold:hover{background:#111111;border-color:#111111}
+  footer .btn{background:#00796F;border-color:#00796F}
+  footer .btn:hover{background:#ffffff;border-color:#ffffff;color:#111111}
+  nav.menu a.active,nav.menu a.active:hover{background:#00796F}
+  .filter-btn.active{background:#00796F;border-color:#00796F}
+  .filter-btn.active:hover{background:#111111;border-color:#111111}
+  .am-month.active{background:#00796F;border-color:#00796F}
+  .chips li:hover{background:#00796F}
+  .carousel .caption,.photos figcaption{background:#00796F}
+  .result-card.featured{background:#00796F}
+  .variedades-highlight.featured{background:#00796F}
+  .step.active{background:#00796F}
+  input:focus-visible,textarea:focus-visible,select:focus-visible{
+    outline:3px solid var(--teal);outline-offset:2px}
+
+  /* marketplaces em destaque no herói */
+  .hero-brands{gap:14px 28px}
+  .hero-brands li{display:flex;align-items:center;gap:10px}
+  .hero-brands li + li::before{content:none;margin:0}
+  .brand-mark{display:inline-grid;place-items:center;width:38px;height:38px;flex:0 0 38px;
+    font-family:var(--display);font-weight:800;font-size:15px;line-height:1}
+  .brand-ml{background:#FFE600;color:#2D3277}
+  .brand-shopee{background:#EE4D2D;color:#ffffff}
+  .brand-amazon{background:#232F3E;color:#ffffff;border-bottom:4px solid #FF9900}
+  .brand-magalu{background:#0086FF;color:#ffffff}
+
+  /* por que eu */
+  .why{background:#ffffff}
+  .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:48px}
+  .why-card{background:#E9F6F1;border-top:6px solid var(--teal);padding:32px 28px 36px;
+    text-align:center}
+  .why-card:nth-child(even){border-top-color:#111111}
+  .why-icon{display:inline-grid;place-items:center;width:64px;height:64px;background:#111111;
+    color:var(--teal);margin-bottom:18px}
+  .why-icon svg{width:32px;height:32px;fill:none;stroke:currentColor;stroke-width:1.8;
+    stroke-linecap:round;stroke-linejoin:round}
+  .why-card h3{font-family:var(--display);font-weight:800;color:#111111;
+    font-size:clamp(19px,2vw,23px);line-height:1.2;margin:0 0 12px}
+  .why-card p{color:#333333;margin:0}
+
+  /* ferramentas com nível de domínio */
+  .tools-level{margin-top:clamp(44px,6vw,64px)}
+  .tools-level h3{font-family:var(--display);font-weight:800;text-transform:uppercase;
+    letter-spacing:.02em;color:#111111;font-size:clamp(20px,2.6vw,28px);
+    text-align:center;margin:0 0 30px}
+  .tools-grid{list-style:none;margin:0;padding:0;display:grid;
+    grid-template-columns:repeat(3,1fr);gap:22px}
+  .tool-row{background:#ffffff;border-top:6px solid var(--teal);padding:24px 24px 26px}
+  .tool-row:nth-child(even){border-top-color:#111111}
+  .tool-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+  .tool-head strong{font-family:var(--display);font-weight:800;color:#111111;font-size:18px}
+  .tool-level{font-family:var(--display);font-weight:800;font-size:12.5px;
+    text-transform:uppercase;letter-spacing:.05em;color:#00796F;white-space:nowrap}
+  .tool-bar{display:flex;gap:5px;margin:14px 0 12px}
+  .tool-bar span{flex:1;height:10px;background:#D7EFE7;opacity:.45;
+    transition:opacity .6s ease,background .6s ease}
+  .tool-bar span.on{background:var(--teal)}
+  .tool-row.in .tool-bar span{opacity:1}
+  .tool-row.in .tool-bar span:nth-child(2){transition-delay:.08s}
+  .tool-row.in .tool-bar span:nth-child(3){transition-delay:.16s}
+  .tool-row.in .tool-bar span:nth-child(4){transition-delay:.24s}
+  .tool-row.in .tool-bar span:nth-child(5){transition-delay:.32s}
+  .tool-row p{color:#444444;font-size:15px;line-height:1.55;margin:0}
+
+  .exp-actions{display:flex;flex-wrap:wrap;gap:12px}
+
+  /* busca nos projetos */
+  .project-search{max-width:560px;margin:42px auto 0;text-align:left}
+  .project-search label{display:block;font-family:var(--display);font-weight:800;
+    text-transform:uppercase;letter-spacing:.04em;font-size:13px;color:#00796F;
+    margin-bottom:8px}
+  .project-search input{display:block;width:100%;min-height:52px;background:#ffffff;
+    border:2px solid var(--teal);color:#111111;font:inherit;font-size:16px;
+    padding:12px 16px}
+  .project-search input::placeholder{color:#5A6B66}
+  .project-search + .project-filters{margin-top:22px}
+  .projects-empty{text-align:center;color:#333333;margin:44px auto 0;max-width:52ch}
+  .link-btn{background:none;border:0;padding:6px 2px;color:#00796F;
+    font-family:var(--display);font-weight:800;text-decoration:underline;
+    text-underline-offset:3px;min-height:44px}
+  .link-btn:hover{color:#111111}
+
+  /* linha do tempo da carreira */
+  .career{margin:44px 0 56px}
+  .career-track{list-style:none;margin:0;padding:34px 0 0;display:grid;
+    grid-template-columns:repeat(6,1fr);gap:18px;position:relative}
+  .career-track::before{content:"";position:absolute;left:0;right:0;top:9px;height:4px;
+    background:var(--teal)}
+  .career-track li{position:relative;padding-top:16px}
+  .career-track li::before{content:"";position:absolute;left:0;top:-34px;width:18px;
+    height:18px;background:#ffffff;border:4px solid var(--teal)}
+  .career-track li.career-now::before{background:#111111;border-color:#111111}
+  .career-when{display:block;font-family:var(--display);font-weight:800;color:#00796F;
+    font-size:14px;letter-spacing:.02em}
+  .career-track strong{display:block;font-family:var(--display);font-weight:800;
+    color:#111111;font-size:16.5px;line-height:1.25;margin:5px 0 4px}
+  .career-track li > span:last-child{color:#444444;font-size:14.5px;line-height:1.45}
+
+  /* anotações */
+  .notes-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:48px}
+  .note-card{background:#ffffff;border-top:6px solid var(--teal);padding:30px 28px 34px;
+    text-align:center;display:flex;flex-direction:column;align-items:center}
+  .note-card:nth-child(even){border-top-color:#111111}
+  .note-card h3{font-family:var(--display);font-weight:800;color:#111111;
+    font-size:clamp(20px,2.2vw,25px);line-height:1.22;margin:14px 0 12px}
+  .note-card p{color:#333333;margin:0 0 14px}
+  .note-meta{font-family:var(--display);font-weight:700;font-size:13.5px;color:#00796F;
+    text-transform:uppercase;letter-spacing:.04em}
+  .note-card .btn{margin-top:auto}
+  .note-article{max-width:760px;margin:0 auto;background:#ffffff;
+    padding:clamp(30px,5vw,56px)}
+  .note-article .project-tag{margin-top:18px}
+  .note-article h3{font-family:var(--display);font-weight:800;color:#111111;
+    font-size:clamp(28px,4.4vw,42px);line-height:1.12;margin:14px 0 10px}
+  .note-article h4{font-family:var(--display);font-weight:800;color:#111111;
+    font-size:20px;margin:30px 0 10px}
+  .note-article p{color:#222222}
+  .note-sign{margin-top:34px;padding-top:22px;border-top:2px solid #DFF2EB;
+    font-family:var(--display);font-weight:700;color:#111111}
+
+  /* compartilhar case/artigo */
+  .share-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:26px}
+  .share-bar .share-label{font-family:var(--display);font-weight:800;font-size:13px;
+    text-transform:uppercase;letter-spacing:.05em;color:#00796F;margin-right:2px}
+  .share-btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;
+    padding:9px 18px;background:#ffffff;border:2px solid var(--teal);color:#111111;
+    font-family:var(--display);font-weight:800;font-size:14px;text-decoration:none;
+    transition:background .2s,color .2s}
+  .share-btn:hover{background:#00796F;color:#ffffff}
+  .share-btn svg{width:17px;height:17px;fill:currentColor;flex:0 0 17px}
+  .share-feedback{font-family:var(--display);font-weight:700;font-size:14px;color:#00796F}
+
+  /* ampliar gráfico em tela cheia */
+  .chart-panel,.am-chart{position:relative}
+  .chart-fs-btn{position:absolute;top:14px;right:14px;z-index:3;display:inline-flex;
+    align-items:center;gap:7px;min-height:44px;padding:8px 14px;background:#111111;
+    border:2px solid #111111;color:#ffffff;font-family:var(--display);font-weight:800;
+    font-size:13px;text-transform:uppercase;letter-spacing:.03em}
+  .chart-fs-btn:hover{background:#00796F;border-color:#00796F}
+  .chart-fs-btn svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2.2;
+    stroke-linecap:round;stroke-linejoin:round}
+  .chart-panel:fullscreen,.am-chart:fullscreen{background:#E9F6F1;overflow:auto;
+    padding:clamp(20px,4vw,48px)}
+  .chart-panel.fs-fallback,.am-chart.fs-fallback{position:fixed;inset:0;z-index:90;
+    overflow:auto;background:#E9F6F1;padding:clamp(20px,4vw,48px)}
+
+  /* modo escuro */
+  html[data-theme="dark"] .project-tag,
+  html[data-theme="dark"] .mini-role,
+  html[data-theme="dark"] .shortcut-go,
+  html[data-theme="dark"] .counter,
+  html[data-theme="dark"] .hero-eyebrow,
+  html[data-theme="dark"] .back-link,
+  html[data-theme="dark"] .job-link,
+  html[data-theme="dark"] .exp-group,
+  html[data-theme="dark"] .job .when,
+  html[data-theme="dark"] .tl-when,
+  html[data-theme="dark"] .ads-funnel-head span,
+  html[data-theme="dark"] .variedades-platform-head span,
+  html[data-theme="dark"] .am-axis span.active,
+  html[data-theme="dark"] .case-actions h4{color:var(--teal)}
+  html[data-theme="dark"] .btn,
+  html[data-theme="dark"] .btn-gold{background:#00796F;border-color:#00796F}
+  html[data-theme="dark"] .btn:hover,
+  html[data-theme="dark"] .btn-gold:hover{background:#ffffff;border-color:#ffffff;color:#111111}
+  html[data-theme="dark"] nav.menu a.active,
+  html[data-theme="dark"] body[data-page="inicio"] header:not(.scrolled) nav.menu a.active,
+  html[data-theme="dark"] body[data-page="contato"] header:not(.scrolled) nav.menu a.active{
+    background:#00796F}
+  html[data-theme="dark"] .filter-btn.active{background:#00796F;border-color:#00796F}
+  html[data-theme="dark"] .why{background:#0B100E}
+  html[data-theme="dark"] .why-card{background:#1B211F}
+  html[data-theme="dark"] .why-card h3{color:#EEF3F1}
+  html[data-theme="dark"] .why-card p{color:#C7D2CE}
+  html[data-theme="dark"] .why-icon{background:#050807}
+  html[data-theme="dark"] .tools-level h3{color:#EEF3F1}
+  html[data-theme="dark"] .tool-row{background:#1B211F}
+  html[data-theme="dark"] .tool-head strong{color:#EEF3F1}
+  html[data-theme="dark"] .tool-level{color:var(--teal)}
+  html[data-theme="dark"] .tool-bar span{background:#24302C}
+  html[data-theme="dark"] .tool-bar span.on{background:var(--teal)}
+  html[data-theme="dark"] .tool-row p{color:#B9C4C0}
+  html[data-theme="dark"] .project-search label{color:var(--teal)}
+  html[data-theme="dark"] .project-search input{background:#1B211F;color:#EEF3F1}
+  html[data-theme="dark"] .project-search input::placeholder{color:#93A39E}
+  html[data-theme="dark"] .projects-empty{color:#C7D2CE}
+  html[data-theme="dark"] .link-btn{color:var(--teal)}
+  html[data-theme="dark"] .link-btn:hover{color:#ffffff}
+  html[data-theme="dark"] .career-track li::before{background:#101413}
+  html[data-theme="dark"] .career-track li.career-now::before{background:#ffffff;border-color:#ffffff}
+  html[data-theme="dark"] .career-when{color:var(--teal)}
+  html[data-theme="dark"] .career-track strong{color:#EEF3F1}
+  html[data-theme="dark"] .career-track li > span:last-child{color:#B9C4C0}
+  html[data-theme="dark"] .note-card{background:#1B211F}
+  html[data-theme="dark"] .note-card h3{color:#EEF3F1}
+  html[data-theme="dark"] .note-card p{color:#C7D2CE}
+  html[data-theme="dark"] .note-meta{color:var(--teal)}
+  html[data-theme="dark"] .note-article{background:#1B211F}
+  html[data-theme="dark"] .note-article h3,
+  html[data-theme="dark"] .note-article h4{color:#EEF3F1}
+  html[data-theme="dark"] .note-article p{color:#D8E2DE}
+  html[data-theme="dark"] .note-sign{border-top-color:#2E3A37;color:#EEF3F1}
+  html[data-theme="dark"] .share-bar .share-label,
+  html[data-theme="dark"] .share-feedback{color:var(--teal)}
+  html[data-theme="dark"] .share-btn{background:#1B211F;color:#EEF3F1}
+  html[data-theme="dark"] .share-btn:hover{background:#00796F;color:#ffffff}
+  html[data-theme="dark"] .chart-panel:fullscreen,
+  html[data-theme="dark"] .am-chart:fullscreen,
+  html[data-theme="dark"] .chart-panel.fs-fallback,
+  html[data-theme="dark"] .am-chart.fs-fallback{background:#101413}
+
+  /* responsivo */
+  @media (max-width:1080px){
+    .why-grid,.tools-grid,.notes-grid{grid-template-columns:1fr 1fr}
+    .career-track{grid-template-columns:repeat(3,1fr);gap:34px 18px}
+  }
+  @media (max-width:640px){
+    .why-grid,.tools-grid,.notes-grid{grid-template-columns:1fr}
+    .career-track{grid-template-columns:1fr 1fr}
+    .hero-brands{gap:12px 20px}
+    .exp-actions .btn{flex:1 1 100%}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .skip-link{transition:none}
+    .tool-bar span{transition:none;opacity:1}
+  }
+</style>
+<script>
+/* ===== Analytics (opcional, desativado até preencher um ID) =====
+   Para medir visitas e quais projetos são mais vistos, basta preencher
+   UMA das duas opções abaixo (ambas gratuitas) e republicar:
+   1) GA4_MEASUREMENT_ID: crie uma propriedade gratuita no Google Analytics
+      (analytics.google.com) e cole aqui o ID no formato "G-XXXXXXXXXX".
+   2) GOATCOUNTER_CODE: crie uma conta gratuita em goatcounter.com e cole
+      aqui só o código do seu site (o trecho antes de ".goatcounter.com").
+   Enquanto os dois estiverem vazios, nenhum script externo é carregado
+   e nada é medido. */
+(function(){
+  "use strict";
+  var GA4_MEASUREMENT_ID = "";   /* <-- cole aqui o ID do Google Analytics 4 */
+  var GOATCOUNTER_CODE = "";     /* <-- ou cole aqui o código do GoatCounter */
+  var queue = [];
+  window.__trackPageview = function(page, detailId, articleId){
+    queue.push({page:page, detailId:detailId, articleId:articleId});
+    flush();
+  };
+  function pathOf(item){
+    if (item.detailId) return "/projetos/" + item.detailId.replace(/^detail-/, "");
+    if (item.articleId) return "/anotacoes/" + item.articleId.replace(/^note-/, "");
+    return "/" + item.page;
+  }
+  function flush(){
+    if (!window.__analyticsReady) return;
+    while (queue.length){
+      var item = queue.shift();
+      var path = pathOf(item);
+      if (window.gtag){
+        window.gtag("event", "page_view", {page_path: path, page_title: document.title});
+        if (item.detailId){
+          window.gtag("event", "project_view", {project: path});
+        }
+        if (item.articleId){
+          window.gtag("event", "article_view", {article: path});
+        }
+      }
+      if (window.goatcounter && window.goatcounter.count){
+        window.goatcounter.count({path: path, title: document.title});
+      }
+    }
+  }
+  if (GA4_MEASUREMENT_ID){
+    var s = document.createElement("script");
+    s.async = true;
+    s.src = "https://www.googletagmanager.com/gtag/js?id=" +
+      encodeURIComponent(GA4_MEASUREMENT_ID);
+    document.head.appendChild(s);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function(){ window.dataLayer.push(arguments); };
+    window.gtag("js", new Date());
+    window.gtag("config", GA4_MEASUREMENT_ID, {send_page_view: false});
+    window.__analyticsReady = true;
+    flush();
+  }
+  /* primeira visita: o roteador ja rodou antes deste script */
+  (function(){
+    var hash = decodeURIComponent(window.location.hash.replace(/^#/, ""));
+    if (hash.indexOf("projetos/") === 0){
+      window.__trackPageview("projetos", "detail-" + hash.slice(9), null);
+    } else if (hash.indexOf("anotacoes/") === 0){
+      window.__trackPageview("anotacoes", null, "note-" + hash.slice(10));
+    } else {
+      window.__trackPageview(hash || "inicio", null, null);
+    }
+  })();
+  if (GOATCOUNTER_CODE){
+    window.goatcounter = {no_onload: true};
+    var g = document.createElement("script");
+    g.async = true;
+    g.src = "https://gc.zgo.at/count.js";
+    g.setAttribute("data-goatcounter",
+      "https://" + GOATCOUNTER_CODE + ".goatcounter.com/count");
+    g.onload = function(){ window.__analyticsReady = true; flush(); };
+    document.head.appendChild(g);
+  }
+})();
+</script>
+<script>
+/* ===== Melhorias: números animados, compartilhar, tela cheia, skip link ===== */
+(function(){
+  "use strict";
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var SITE = "https://eniosantana.github.io/";
+
+  /* pular para o conteúdo: foca o título da página ativa */
+  var skip = document.getElementById("skipLink");
+  if (skip){
+    skip.addEventListener("click", function(e){
+      e.preventDefault();
+      var active = document.querySelector(".page.active");
+      var target = active && (active.querySelector("[data-page-title]") ||
+        active.querySelector("h1, h2"));
+      if (target){
+        if (!target.hasAttribute("tabindex")) target.setAttribute("tabindex", "-1");
+        target.scrollIntoView({behavior: reduced ? "auto" : "smooth"});
+        target.focus({preventScroll: true});
+      }
+    });
+  }
+
+  /* faixa de números: conta de zero até o valor ao entrar na tela */
+  var bandNums = Array.prototype.slice.call(
+    document.querySelectorAll(".numbers-band [data-count-to]"));
+  function formatCount(el, value){
+    var fmt = el.getAttribute("data-count-format");
+    if (fmt === "brl"){
+      return "R$ " + value.toLocaleString("pt-BR",
+        {minimumFractionDigits: 2, maximumFractionDigits: 2});
+    }
+    if (fmt === "roas"){
+      return "ROAS " + value.toLocaleString("pt-BR",
+        {minimumFractionDigits: 1, maximumFractionDigits: 1}) + "x";
+    }
+    if (fmt === "mil") return "+" + Math.round(value) + " mil";
+    return Math.round(value).toLocaleString("pt-BR");
+  }
+  function animateCount(el){
+    var target = parseFloat(el.getAttribute("data-count-to"));
+    var start = null, duration = 1800;
+    function tick(now){
+      if (!start) start = now;
+      var t = Math.min((now - start) / duration, 1);
+      var eased = 1 - Math.pow(1 - t, 3);
+      el.textContent = formatCount(el, target * eased);
+      if (t < 1) requestAnimationFrame(tick);
+      else el.textContent = formatCount(el, target);
+    }
+    requestAnimationFrame(tick);
+  }
+  if (bandNums.length){
+    if (reduced || !("IntersectionObserver" in window)){
+      bandNums.forEach(function(el){
+        el.textContent = formatCount(el, parseFloat(el.getAttribute("data-count-to")));
+      });
+    } else {
+      var nio = new IntersectionObserver(function(entries){
+        entries.forEach(function(entry){
+          if (!entry.isIntersecting) return;
+          nio.unobserve(entry.target);
+          animateCount(entry.target);
+        });
+      }, {threshold: .35});
+      bandNums.forEach(function(el){ nio.observe(el); });
+    }
+  }
+
+  /* compartilhar: LinkedIn + copiar link direto do case/artigo */
+  var LINKEDIN_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">' +
+    '<path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5ZM.22 8.09h4.56V23H.22V8.09ZM8.34 8.09h4.37v2.04h.06c.61-1.15 2.1-2.37 4.32-2.37 4.62 0 5.47 3.04 5.47 7v8.24h-4.55v-7.3c0-1.74-.03-3.99-2.43-3.99-2.44 0-2.81 1.9-2.81 3.86V23H8.34V8.09Z"/></svg>';
+  function addShareBar(container, hashPath, label){
+    if (!container || container.querySelector(".share-bar")) return;
+    var url = SITE + "#" + hashPath;
+    var bar = document.createElement("div");
+    bar.className = "share-bar";
+    bar.innerHTML =
+      '<span class="share-label">Compartilhar</span>' +
+      '<a class="share-btn" target="_blank" rel="noopener" ' +
+        'aria-label="Compartilhar ' + label + ' no LinkedIn" ' +
+        'href="https://www.linkedin.com/sharing/share-offsite/?url=' +
+        encodeURIComponent(url) + '">' + LINKEDIN_SVG + 'LinkedIn</a>' +
+      '';
+    var positives = container.querySelector(".case-positives");
+    if (positives && positives.parentNode === container){
+      container.insertBefore(bar, positives.nextSibling);
+    } else {
+      container.appendChild(bar);
+    }
+  }
+  Array.prototype.forEach.call(
+    document.querySelectorAll(".project-detail"), function(detail){
+      var slug = detail.id.replace(/^detail-/, "");
+      var card = detail.querySelector(".case-card");
+      var titleEl = detail.querySelector("[data-detail-title]");
+      addShareBar(card, "projetos/" + slug,
+        "o case " + (titleEl ? titleEl.textContent.trim() : slug));
+    });
+  Array.prototype.forEach.call(
+    document.querySelectorAll(".note-article"), function(article){
+      var slug = article.id.replace(/^note-/, "");
+      var titleEl = article.querySelector("[data-article-title]");
+      addShareBar(article, "anotacoes/" + slug,
+        "a anotação " + (titleEl ? titleEl.textContent.trim() : slug));
+    });
+
+  /* ampliar gráficos dos cases em tela cheia */
+  var EXPAND_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">' +
+    '<path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"/></svg>';
+  Array.prototype.forEach.call(
+    document.querySelectorAll(".chart-panel, .am-chart"), function(panel){
+      if (panel.querySelector(".chart-fs-btn")) return;
+      var head = panel.querySelector("h4, h5");
+      var name = head ? head.textContent.trim() : "gráfico";
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "chart-fs-btn";
+      btn.innerHTML = EXPAND_SVG + "<span>Ampliar</span>";
+      btn.setAttribute("aria-label", "Ampliar em tela cheia: " + name);
+      btn.addEventListener("click", function(){
+        if (document.fullscreenElement === panel){
+          if (document.exitFullscreen) document.exitFullscreen();
+          return;
+        }
+        if (panel.classList.contains("fs-fallback")){
+          panel.classList.remove("fs-fallback");
+          document.body.style.overflow = "";
+          return;
+        }
+        if (panel.requestFullscreen){
+          var pr = panel.requestFullscreen();
+          if (pr && pr.catch) pr.catch(function(){
+            panel.classList.add("fs-fallback");
+            document.body.style.overflow = "hidden";
+          });
+        } else {
+          panel.classList.add("fs-fallback");
+          document.body.style.overflow = "hidden";
+        }
+      });
+      panel.appendChild(btn);
+    });
+  document.addEventListener("keydown", function(e){
+    if (e.key !== "Escape") return;
+    Array.prototype.forEach.call(
+      document.querySelectorAll(".fs-fallback"), function(panel){
+        panel.classList.remove("fs-fallback");
+        document.body.style.overflow = "";
+      });
+  });
+})();
+</script>
 <a class="whatsapp-float" href="https://wa.me/5512981182265" target="_blank" rel="noopener"
    aria-label="Falar com Enio Santana no WhatsApp" title="Falar no WhatsApp">
   <svg viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.6-94-25.1l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 6.5-12 3.7-5.5-2.8-23.4-8.6-44.6-27.4-16.5-14.6-27.6-32.8-30.8-38.3-3.2-5.6-.3-8.6 2.4-11.4 2.5-2.5 5.5-6.4 8.3-9.6 2.8-3.2 4.6-8.3 6.9-12.5 2.3-4.2 1.2-7.8-.5-11.1-1.7-3.3-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.4-12.5-9.6-3.2-.2-6.9-.3-10.6-.3-3.7 0-9.7 1.4-14.8 6.9-5.1 5.5-19.4 20.4-19.4 49.7s20.4 57.7 23.2 61.8c2.8 4.2 40.1 61.1 97.2 85.7 36.3 15.6 36.3 16.9 48.4 16.9 12.1 0 39.1-4.8 44.6-11.1 5.5-6.4 5.5-18.5 5.5-21.3 0-2.8-1.1-4.2-6.6-6.9z"/></svg>
