@@ -2113,6 +2113,86 @@
   html[data-theme="dark"] .job-desc{color:#C7D2CE}
   html[data-theme="dark"] footer{background:#050807;color:#ffffff}
   html[data-theme="dark"] .foot-meta{border-top-color:#2A3330;color:#B9C4C0}
+
+<style>
+  /* ---------- faixa de números em destaque (abaixo do herói) ---------- */
+  .numbers-band{background:#111111;border-top:6px solid var(--teal);padding:clamp(38px,5vw,56px) 0}
+  .numbers-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(22px,3.5vw,44px)}
+  .number-item{text-align:center;padding:0 6px}
+  .number-item + .number-item{border-left:1px solid #333333}
+  .number-item strong{display:block;font-family:var(--display);font-weight:800;color:var(--teal);
+    font-size:clamp(27px,3.4vw,44px);line-height:1.08;letter-spacing:-.01em;white-space:nowrap}
+  .number-item span{display:block;margin-top:9px;font-size:14.5px;line-height:1.55;color:#E9F6F1}
+  html[data-theme="dark"] .numbers-band{background:#050807}
+  @media (max-width:900px){
+    .numbers-grid{grid-template-columns:1fr 1fr}
+    .number-item:nth-child(3){border-left:0}
+  }
+  @media (max-width:480px){
+    .number-item strong{font-size:23px}
+    .number-item span{font-size:13px}
+  }
+
+  /* ---------- filtros de projetos por canal ---------- */
+  .project-filters{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:42px}
+  .filter-btn{background:#ffffff;border:2px solid var(--teal);color:#111111;
+    font-family:var(--display);font-weight:800;text-transform:uppercase;letter-spacing:.03em;
+    font-size:14px;min-height:48px;padding:10px 24px;transition:background .2s,color .2s}
+  .filter-btn:hover{background:#DFF2EB;color:#111111}
+  .filter-btn.active{background:var(--teal);color:#ffffff}
+  .filter-btn.active:hover{background:#111111;border-color:#111111}
+  .project-filters + .project-grid{margin-top:36px}
+  html[data-theme="dark"] .filter-btn{background:#1B211F;color:#EEF3F1}
+  html[data-theme="dark"] .filter-btn:hover{background:#24302C;color:#ffffff}
+  html[data-theme="dark"] .filter-btn.active{background:var(--teal);color:#ffffff}
+  html[data-theme="dark"] .filter-btn.active:hover{background:#ffffff;border-color:#ffffff;color:#111111}
+  @keyframes filterIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+  .mini-card.just-filtered{animation:filterIn .45s ease both}
+
+  /* ---------- formulário de contato (rodapé preto) ---------- */
+  .contact-form{max-width:720px;margin:0 auto 64px;text-align:center}
+  .contact-form .form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .contact-form label{display:block;text-align:left;font-family:var(--display);font-weight:800;
+    text-transform:uppercase;letter-spacing:.04em;font-size:13px;color:var(--teal);margin-bottom:16px}
+  .contact-form input,.contact-form textarea{display:block;width:100%;margin-top:8px;
+    background:#1E1E1E;border:2px solid #333333;color:#ffffff;font:inherit;font-size:16px;
+    text-transform:none;letter-spacing:0;padding:14px 16px;transition:border-color .2s}
+  .contact-form textarea{resize:vertical;min-height:130px}
+  .contact-form input::placeholder,.contact-form textarea::placeholder{color:#9AA5A1}
+  .contact-form input:focus,.contact-form textarea:focus{outline:3px solid var(--teal);
+    outline-offset:1px;border-color:var(--teal)}
+  .contact-form .btn{margin-top:6px;min-width:240px}
+  html[data-theme="dark"] .contact-form input,
+  html[data-theme="dark"] .contact-form textarea{background:#101413;border-color:#2A3330}
+  @media (max-width:640px){
+    .contact-form .form-row{grid-template-columns:1fr}
+    .contact-form .btn{width:100%}
+  }
+
+  /* ---------- surgimento suave ao rolar: cascata leve nas grades ---------- */
+  .numbers-grid .number-item:nth-child(2),
+  .shortcuts .shortcut:nth-child(2),
+  .cards .card:nth-child(2),
+  .project-grid .mini-card:nth-child(2){transition-delay:.07s}
+  .numbers-grid .number-item:nth-child(3),
+  .shortcuts .shortcut:nth-child(3),
+  .cards .card:nth-child(3),
+  .project-grid .mini-card:nth-child(3){transition-delay:.14s}
+  .numbers-grid .number-item:nth-child(4),
+  .shortcuts .shortcut:nth-child(4),
+  .cards .card:nth-child(4),
+  .project-grid .mini-card:nth-child(4){transition-delay:.21s}
+  .shortcuts .shortcut:nth-child(5),
+  .cards .card:nth-child(5),
+  .project-grid .mini-card:nth-child(5){transition-delay:.28s}
+  .cards .card:nth-child(6),
+  .project-grid .mini-card:nth-child(6){transition-delay:.35s}
+  .project-grid .mini-card:nth-child(7){transition-delay:.42s}
+  @media (prefers-reduced-motion:reduce){
+    .mini-card.just-filtered{animation:none}
+    .numbers-grid .number-item,.shortcuts .shortcut,.cards .card,
+    .project-grid .mini-card{transition-delay:0s}
+  }
 </style>
 </head>
 <body data-page="inicio">
@@ -2190,6 +2270,28 @@
   </div>
   <a class="scroll-cue" href="#destaques" aria-label="Descer para os destaques">↓</a>
 </section>
+
+  <!-- NÚMEROS EM DESTAQUE (valores já exibidos nos cases) -->
+  <section class="numbers-band" aria-label="Números em destaque dos cases">
+    <div class="wrap numbers-grid">
+      <div class="number-item reveal">
+        <strong>R$ 350.303,46</strong>
+        <span>de faturamento nos 4 meses de atuação (out/2023–jan/2024) no case de variedades — Mercado Livre, Shopee e Amazon</span>
+      </div>
+      <div class="number-item reveal">
+        <strong>8.011</strong>
+        <span>vendas na operação de variedades em marketplaces (abr/2024–jan/2025)</span>
+      </div>
+      <div class="number-item reveal">
+        <strong>ROAS 10,7x</strong>
+        <span>em ads no período do case de variedades (out/2023–jan/2024)</span>
+      </div>
+      <div class="number-item reveal">
+        <strong>+21 mil</strong>
+        <span>pedidos registrados desde março de 2025 no case de tecidos e decoração</span>
+      </div>
+    </div>
+  </section>
 
   <!-- DESTAQUES + ATALHOS -->
   <section class="section" id="destaques">
@@ -2766,8 +2868,17 @@
       de graduação em Arquitetura. Cada card resume o setor, o tipo de atuação e o que foi
       feito — toque em “Ver detalhes” para abrir o projeto completo.</p>
 
+      <div class="project-filters reveal" id="projectFilters" role="group" aria-label="Filtrar projetos por canal">
+        <button type="button" class="filter-btn active" data-filter="todos" aria-pressed="true">Todos</button>
+        <button type="button" class="filter-btn" data-filter="shopee" aria-pressed="false">Shopee</button>
+        <button type="button" class="filter-btn" data-filter="mercado-livre" aria-pressed="false">Mercado Livre</button>
+        <button type="button" class="filter-btn" data-filter="amazon" aria-pressed="false">Amazon</button>
+        <button type="button" class="filter-btn" data-filter="multicanal" aria-pressed="false">Multicanal</button>
+      </div>
+      <p class="sr-only" id="filterStatus" aria-live="polite"></p>
+
       <div class="project-grid" id="projectList">
-        <article class="mini-card reveal">
+        <article class="mini-card reveal" data-channels="shopee">
           <img class="mini-thumb" src="assets/capa-tecidos.webp" width="1000" height="1333" loading="lazy"
             alt="Foto de rolos de tecidos coloridos empilhados em prateleiras" decoding="async">
           <div class="mini-body">
@@ -2788,7 +2899,7 @@
           </div>
         </article>
 
-        <article class="mini-card reveal">
+        <article class="mini-card reveal" data-channels="multicanal shopee mercado-livre amazon">
           <img class="mini-thumb" src="assets/capa-embalagens.webp" width="700" height="500" loading="lazy"
             alt="Foto de galpão com prateleiras altas e caixas de papelão de embalagens" decoding="async">
           <div class="mini-body">
@@ -2813,7 +2924,7 @@
           </div>
         </article>
 
-        <article class="mini-card reveal">
+        <article class="mini-card reveal" data-channels="multicanal shopee mercado-livre amazon">
           <img class="mini-thumb" src="assets/capa-utensilios.webp" width="900" height="1350" loading="lazy"
             alt="Foto de utensílios de cozinha coloridos pendurados em painel verde-água" decoding="async">
           <div class="mini-body">
@@ -2836,7 +2947,7 @@
             <a class="btn mini-btn" href="#projetos/utensilios-domesticos-multicanal">Ver detalhes</a>
           </div>
         </article>
-        <article class="mini-card reveal">
+        <article class="mini-card reveal" data-channels="shopee">
           <img class="mini-thumb" src="assets/capa-automotiva.webp" width="1100" height="613" loading="lazy"
             alt="Foto de aplicação de película verde-água em porta de carro em oficina de personalização" decoding="async">
           <div class="mini-body">
@@ -2861,7 +2972,7 @@
           </div>
         </article>
 
-        <article class="mini-card reveal">
+        <article class="mini-card reveal" data-channels="multicanal shopee mercado-livre amazon">
           <img class="mini-thumb" src="assets/capa-variedades-1.webp" width="1100" height="613" loading="lazy"
             alt="Foto de caixas de envio coloridas, em verde-água e coral, sobre mesa de expedição" decoding="async">
           <div class="mini-body">
@@ -2890,7 +3001,7 @@
         </article>
 
 
-        <article class="mini-card reveal">
+        <article class="mini-card reveal" data-channels="multicanal mercado-livre shopee amazon">
           <img class="mini-thumb" src="assets/capa-variedades-2.webp" width="1100" height="733" loading="lazy"
             alt="Foto de prateleiras de estoque cheias de produtos variados em centro de distribuição" decoding="async">
           <div class="mini-body">
@@ -2919,7 +3030,7 @@
           </div>
         </article>
 
-        <article class="mini-card reveal">
+        <article class="mini-card reveal" data-channels="">
           <img class="mini-thumb" src="assets/capa-tfg.webp" width="1000" height="1250" loading="lazy"
             alt="Ilustração da Unidade Educativa de Uso Comunitário: prédio escolar com telhado verde e horta, piscina pública e anfiteatro" decoding="async">
           <div class="mini-body">
@@ -5624,6 +5735,24 @@
       <a class="btn" href="https://www.linkedin.com/in/enio-santana" target="_blank" rel="noopener">LinkedIn ↗</a>
       <a class="btn ghost" href="mailto:enio.santanafs@gmail.com">enio.santanafs@gmail.com</a>
     </div>
+    <form class="contact-form reveal" id="contactForm"
+      action="mailto:enio.santanafs@gmail.com" method="post" enctype="text/plain">
+      <div class="form-row">
+        <label for="contactName">Nome
+          <input id="contactName" name="nome" type="text" autocomplete="name"
+            placeholder="Seu nome" required>
+        </label>
+        <label for="contactEmail">E-mail
+          <input id="contactEmail" name="email" type="email" autocomplete="email"
+            placeholder="voce@empresa.com" required>
+        </label>
+      </div>
+      <label for="contactMessage">Mensagem
+        <textarea id="contactMessage" name="mensagem" rows="5"
+          placeholder="Como posso ajudar?" required></textarea>
+      </label>
+      <button class="btn" type="submit">Enviar mensagem</button>
+    </form>
     <div class="foot-meta">
       <span>Enio Santana</span>
       <span>São José dos Campos, SP</span>
@@ -5694,6 +5823,8 @@
       if (on) showingDetail = true;
     });
     if (list) list.hidden = showingDetail;
+    var filters = document.getElementById("projectFilters");
+    if (filters) filters.hidden = showingDetail;
 
     closeMenu();
     if (anchorEl){
@@ -5764,7 +5895,7 @@
   if ("IntersectionObserver" in window && !reduced){
     var io = new IntersectionObserver(function(entries){
       entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } });
-    }, {threshold:.12});
+    }, {threshold:.12, rootMargin:"0px 0px -6% 0px"});
     revealEls.forEach(function(el){ io.observe(el); });
   } else {
     revealEls.forEach(function(el){ el.classList.add("in"); });
@@ -6763,5 +6894,92 @@
     }
   })();
 </script>
+<script>
+/* ===== Filtros de projetos por canal + formulário de contato (mailto) ===== */
+(function(){
+  "use strict";
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* filtros: mostra só os projetos do canal escolhido, sem recarregar */
+  var filterBox = document.getElementById("projectFilters");
+  var status = document.getElementById("filterStatus");
+  if (filterBox){
+    var buttons = Array.prototype.slice.call(filterBox.querySelectorAll(".filter-btn"));
+    var cards = Array.prototype.slice.call(
+      document.querySelectorAll("#projectList .mini-card"));
+    buttons.forEach(function(btn){
+      btn.addEventListener("click", function(){
+        var filter = btn.getAttribute("data-filter");
+        buttons.forEach(function(b){
+          var on = b === btn;
+          b.classList.toggle("active", on);
+          b.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+        var shown = 0;
+        cards.forEach(function(card){
+          var channels = (card.getAttribute("data-channels") || "").split(" ");
+          var show = filter === "todos" || channels.indexOf(filter) !== -1;
+          card.hidden = !show;
+          if (show){
+            shown++;
+            card.classList.add("in");
+            if (!reduced){
+              card.classList.remove("just-filtered");
+              void card.offsetWidth;
+              card.classList.add("just-filtered");
+            }
+          }
+        });
+        if (status){
+          status.textContent = shown === 1
+            ? "1 projeto exibido."
+            : shown + " projetos exibidos.";
+        }
+      });
+    });
+  }
+
+  /* formulário: abre o e-mail do Enio já preenchido (site estático) */
+  var form = document.getElementById("contactForm");
+  if (form){
+    form.addEventListener("submit", function(e){
+      e.preventDefault();
+      var nome = document.getElementById("contactName").value.trim();
+      var email = document.getElementById("contactEmail").value.trim();
+      var mensagem = document.getElementById("contactMessage").value.trim();
+      var subject = "Contato pelo portfólio" + (nome ? " — " + nome : "");
+      var body = "Nome: " + nome + "\nE-mail: " + email + "\n\n" + mensagem;
+      window.location.href = "mailto:enio.santanafs@gmail.com"
+        + "?subject=" + encodeURIComponent(subject)
+        + "&body=" + encodeURIComponent(body);
+    });
+  }
+})();
+</script>
+<style>
+  .whatsapp-float{position:fixed;right:20px;z-index:60;
+    bottom:calc(20px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    width:54px;height:54px;border-radius:50%;display:grid;place-items:center;
+    background:var(--teal,#00A99D);color:#fff;text-decoration:none;
+    box-shadow:0 6px 18px rgba(11,36,71,.28);
+    transition:transform .25s ease,box-shadow .25s ease,background .25s ease}
+  .whatsapp-float svg{width:28px;height:28px;fill:currentColor;display:block}
+  .whatsapp-float:hover{background:#008f84;transform:translateY(-2px);
+    box-shadow:0 10px 22px rgba(11,36,71,.32)}
+  .whatsapp-float:focus-visible{outline:3px solid var(--petrol,#0b2447);outline-offset:3px}
+  @media (max-width:640px){
+    .whatsapp-float{right:16px;width:52px;height:52px;
+      bottom:calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+    .whatsapp-float svg{width:27px;height:27px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .whatsapp-float{transition:none}
+    .whatsapp-float:hover{transform:none}
+  }
+</style>
+<a class="whatsapp-float" href="https://wa.me/5512981182265" target="_blank" rel="noopener"
+   aria-label="Falar com Enio Santana no WhatsApp" title="Falar no WhatsApp">
+  <svg viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.6-94-25.1l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 6.5-12 3.7-5.5-2.8-23.4-8.6-44.6-27.4-16.5-14.6-27.6-32.8-30.8-38.3-3.2-5.6-.3-8.6 2.4-11.4 2.5-2.5 5.5-6.4 8.3-9.6 2.8-3.2 4.6-8.3 6.9-12.5 2.3-4.2 1.2-7.8-.5-11.1-1.7-3.3-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.4-12.5-9.6-3.2-.2-6.9-.3-10.6-.3-3.7 0-9.7 1.4-14.8 6.9-5.1 5.5-19.4 20.4-19.4 49.7s20.4 57.7 23.2 61.8c2.8 4.2 40.1 61.1 97.2 85.7 36.3 15.6 36.3 16.9 48.4 16.9 12.1 0 39.1-4.8 44.6-11.1 5.5-6.4 5.5-18.5 5.5-21.3 0-2.8-1.1-4.2-6.6-6.9z"/></svg>
+</a>
 </body>
 </html>
