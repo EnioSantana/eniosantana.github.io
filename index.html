@@ -721,6 +721,9 @@
     transition:transform .3s}
   .mini-card:hover{transform:translateY(-5px)}
   .mini-thumb{width:100%;aspect-ratio:16/8.6;object-fit:cover;object-position:top center}
+  .mini-thumb-link{display:block}
+  .mini-thumb-link:hover .mini-thumb{opacity:.92}
+  .mini-thumb-link:focus-visible{outline:3px solid var(--teal);outline-offset:-3px}
   .mini-body{display:flex;flex-direction:column;align-items:flex-start;padding:28px 30px 32px;flex:1}
   .mini-tag{border-color:var(--teal);color:var(--petrol)}
   .mini-card h3{font-family:var(--font);font-weight:800;text-transform:uppercase;color:var(--petrol);
@@ -2879,8 +2882,10 @@
 
       <div class="project-grid" id="projectList">
         <article class="mini-card reveal" data-channels="shopee">
-          <img class="mini-thumb" src="assets/capa-tecidos.webp" width="1000" height="1333" loading="lazy"
+          <a class="mini-thumb-link" href="#projetos/tecidos-shopee" aria-label="Ver detalhes do projeto: Tecidos e decoração — Shopee">
+            <img class="mini-thumb" src="assets/capa-tecidos.webp" width="1000" height="1333" loading="lazy"
             alt="Foto de rolos de tecidos coloridos empilhados em prateleiras" decoding="async">
+          </a>
           <div class="mini-body">
             <span class="project-tag mini-tag">Tecidos e decoração / e-commerce</span>
             <h3>Tecidos e decoração — Shopee</h3>
@@ -2900,8 +2905,10 @@
         </article>
 
         <article class="mini-card reveal" data-channels="multicanal shopee mercado-livre amazon">
-          <img class="mini-thumb" src="assets/capa-embalagens.webp" width="700" height="500" loading="lazy"
+          <a class="mini-thumb-link" href="#projetos/embalagens-multicanal" aria-label="Ver detalhes do projeto: Embalagens — operação multicanal">
+            <img class="mini-thumb" src="assets/capa-embalagens.webp" width="700" height="500" loading="lazy"
             alt="Foto de galpão com prateleiras altas e caixas de papelão de embalagens" decoding="async">
+          </a>
           <div class="mini-body">
             <span class="project-tag mini-tag">Embalagens / e-commerce</span>
             <h3>Embalagens — operação multicanal</h3>
@@ -2925,8 +2932,10 @@
         </article>
 
         <article class="mini-card reveal" data-channels="multicanal shopee mercado-livre amazon">
-          <img class="mini-thumb" src="assets/capa-utensilios.webp" width="900" height="1350" loading="lazy"
+          <a class="mini-thumb-link" href="#projetos/utensilios-domesticos-multicanal" aria-label="Ver detalhes do projeto: Utensílios domésticos — operação multicanal">
+            <img class="mini-thumb" src="assets/capa-utensilios.webp" width="900" height="1350" loading="lazy"
             alt="Foto de utensílios de cozinha coloridos pendurados em painel verde-água" decoding="async">
+          </a>
           <div class="mini-body">
             <span class="project-tag mini-tag">Utensílios domésticos / e-commerce</span>
             <h3>Utensílios domésticos — operação multicanal</h3>
@@ -2948,8 +2957,10 @@
           </div>
         </article>
         <article class="mini-card reveal" data-channels="shopee">
-          <img class="mini-thumb" src="assets/capa-automotiva.webp" width="1100" height="613" loading="lazy"
+          <a class="mini-thumb-link" href="#projetos/personalizacao-automotiva-shopee" aria-label="Ver detalhes do projeto: Personalização automotiva — crescimento na Shopee">
+            <img class="mini-thumb" src="assets/capa-automotiva.webp" width="1100" height="613" loading="lazy"
             alt="Foto de aplicação de película verde-água em porta de carro em oficina de personalização" decoding="async">
+          </a>
           <div class="mini-body">
             <span class="project-tag mini-tag">Personalização automotiva / e-commerce</span>
             <h3>Personalização automotiva — crescimento na Shopee</h3>
@@ -2973,8 +2984,10 @@
         </article>
 
         <article class="mini-card reveal" data-channels="multicanal shopee mercado-livre amazon">
-          <img class="mini-thumb" src="assets/capa-variedades-1.webp" width="1100" height="613" loading="lazy"
+          <a class="mini-thumb-link" href="#projetos/variedades-marketplaces" aria-label="Ver detalhes do projeto: Empresa de Variedades — Operação em Marketplaces">
+            <img class="mini-thumb" src="assets/capa-variedades-1.webp" width="1100" height="613" loading="lazy"
             alt="Foto de caixas de envio coloridas, em verde-água e coral, sobre mesa de expedição" decoding="async">
+          </a>
           <div class="mini-body">
             <span class="project-tag mini-tag">Marketplaces / operação multicanal</span>
             <h3>Empresa de Variedades — Operação em Marketplaces</h3>
@@ -3002,8 +3015,10 @@
 
 
         <article class="mini-card reveal" data-channels="multicanal mercado-livre shopee amazon">
-          <img class="mini-thumb" src="assets/capa-variedades-2.webp" width="1100" height="733" loading="lazy"
+          <a class="mini-thumb-link" href="#projetos/variedades-mercado-livre-shopee-amazon" aria-label="Ver detalhes do projeto: Empresa de Variedades — Mercado Livre, Shopee e Amazon">
+            <img class="mini-thumb" src="assets/capa-variedades-2.webp" width="1100" height="733" loading="lazy"
             alt="Foto de prateleiras de estoque cheias de produtos variados em centro de distribuição" decoding="async">
+          </a>
           <div class="mini-body">
             <span class="project-tag mini-tag">Variedades / marketplaces</span>
             <h3>Empresa de Variedades — Mercado Livre, Shopee e Amazon</h3>
@@ -3031,8 +3046,10 @@
         </article>
 
         <article class="mini-card reveal" data-channels="">
-          <img class="mini-thumb" src="assets/capa-tfg.webp" width="1000" height="1250" loading="lazy"
+          <a class="mini-thumb-link" href="#projetos/tfg-unidade-educativa" aria-label="Ver detalhes do projeto: TFG — Unidade Educativa de Uso Comunitário">
+            <img class="mini-thumb" src="assets/capa-tfg.webp" width="1000" height="1250" loading="lazy"
             alt="Ilustração da Unidade Educativa de Uso Comunitário: prédio escolar com telhado verde e horta, piscina pública e anfiteatro" decoding="async">
+          </a>
           <div class="mini-body">
             <span class="project-tag mini-tag">Arquitetura / trabalho final de graduação</span>
             <h3>TFG — Unidade Educativa de Uso Comunitário</h3>
@@ -5726,7 +5743,8 @@
             campanhas promocionais, ofertas relâmpago na curva A, melhoria das fotos e ajustes
             de preço. Resultado: +45% no faturamento médio mensal, +55% nos pedidos e
             +3 a 7 pontos percentuais de margem.
-            <a class="job-link" href="#resultados">Ver resultados e gráficos →</a></p>
+            <a class="job-link" href="#resultados">Ver resultados e gráficos →</a>
+            <a class="job-link" href="#projetos/tecidos-shopee">Ver o caso completo →</a></p>
           </div>
         </div>
 
@@ -5737,7 +5755,8 @@
             <p class="job-desc">Operação em marketplaces começada do zero, com
             impulsionamento completo em ads, criação de kits, novos produtos,
             verificação de concorrência, promoções e SAC. Resultado:
-            R$ 260.970,25 de faturamento no período.</p>
+            R$ 260.970,25 de faturamento no período.
+            <a class="job-link" href="#projetos/variedades-marketplaces">Ver o caso completo →</a></p>
           </div>
         </div>
 
@@ -5748,7 +5767,8 @@
             <p class="job-desc">Aumento de vendas, promoções e estruturação e escala de
             Shopee Ads em duas contas somadas. Resultado: faturamento médio mensal de
             ago–out/2024 4,16x o de jan–mar (+316%), com receita via Ads de 5,8% para
-            28,5% do faturamento, ROAS ponderado de 7,4x e ACOS de 13,6%.</p>
+            28,5% do faturamento, ROAS ponderado de 7,4x e ACOS de 13,6%.
+            <a class="job-link" href="#projetos/personalizacao-automotiva-shopee">Ver o caso completo →</a></p>
           </div>
         </div>
 
@@ -5760,7 +5780,8 @@
             ads, ativação da Shopee e da Amazon, melhoria no controle de estoque no
             ERP Bling e revisão de produtos, fotos, vídeos e SKUs. Resultado:
             R$ 350.303,46 de faturamento nos 4 meses, com receita de ads de
-            R$ 79.543,00 para investimento de R$ 7.432,00 (ROAS de 10,7x).</p>
+            R$ 79.543,00 para investimento de R$ 7.432,00 (ROAS de 10,7x).
+            <a class="job-link" href="#projetos/variedades-mercado-livre-shopee-amazon">Ver o caso completo →</a></p>
           </div>
         </div>
 
@@ -5771,7 +5792,8 @@
             <p class="job-desc">Operação multicanal e ads em Shopee, Mercado Livre, Magalu e
             Amazon, com expansão de 2 para 4 canais ao longo do ano. Resultado:
             +117% de faturamento e +123% de vendas entre semestres, com conversão ponderada
-            de 0,89% para 1,51% e ACOS ponderado de 27,1% para 10,1%.</p>
+            de 0,89% para 1,51% e ACOS ponderado de 27,1% para 10,1%.
+            <a class="job-link" href="#projetos/utensilios-domesticos-multicanal">Ver o caso completo →</a></p>
           </div>
         </div>
       </div>
