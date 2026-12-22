@@ -1314,8 +1314,12 @@
   .btn.ghost{background:transparent;border-color:#ffffff;color:#ffffff}
   .btn.ghost:hover{background:#ffffff;border-color:#ffffff;color:#111111}
 
-  /* herói centralizado */
-  .hero{background:#E9F6F1;color:#111111}
+  /* herói centralizado — grade sutil de fundo, só no herói */
+  .hero{color:#111111;background-color:#E9F6F1;
+    background-image:
+      linear-gradient(rgba(0,169,157,.04) 1px,transparent 1px),
+      linear-gradient(90deg,rgba(17,17,17,.03) 1px,transparent 1px);
+    background-size:64px 64px;background-position:center top}
   .hero-rings,.hero-dots{display:none}
   .hero-inner{grid-template-columns:1fr;justify-items:center;text-align:center;
     min-height:0;padding:156px 0 84px;gap:56px}
@@ -1806,8 +1810,12 @@
   html[data-theme="dark"] .btn.ghost{background:transparent;border-color:#ffffff;color:#ffffff}
   html[data-theme="dark"] .btn.ghost:hover{background:#ffffff;border-color:#ffffff;color:#111111}
 
-  /* herói */
-  html[data-theme="dark"] .hero{background:#101413;color:#EEF3F1}
+  /* herói — mesma grade, um pouco mais presente no escuro */
+  html[data-theme="dark"] .hero{color:#EEF3F1;background-color:#101413;
+    background-image:
+      linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),
+      linear-gradient(90deg,rgba(0,169,157,.06) 1px,transparent 1px);
+    background-size:64px 64px;background-position:center top}
   html[data-theme="dark"] .hero-name{color:var(--teal);-webkit-text-fill-color:var(--teal)}
   html[data-theme="dark"] .hero-name::after{background:#ffffff}
   html[data-theme="dark"] .hero-role{color:#ffffff}
