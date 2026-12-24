@@ -7485,7 +7485,7 @@
   /* linha do tempo da carreira */
   .career{margin:44px 0 56px}
   .career-track{list-style:none;margin:0;padding:34px 0 0;display:grid;
-    grid-template-columns:repeat(6,1fr);gap:18px;position:relative}
+    grid-template-columns:repeat(7,minmax(0,1fr));gap:16px;position:relative}
   .career-track::before{content:"";position:absolute;left:0;right:0;top:9px;height:4px;
     background:var(--teal)}
   .career-track li{position:relative;padding-top:16px}
@@ -7495,8 +7495,8 @@
   .career-when{display:block;font-family:var(--display);font-weight:800;color:#00796F;
     font-size:14px;letter-spacing:.02em}
   .career-track strong{display:block;font-family:var(--display);font-weight:800;
-    color:#111111;font-size:16.5px;line-height:1.25;margin:5px 0 4px}
-  .career-track li > span:last-child{color:#444444;font-size:14.5px;line-height:1.45}
+    color:#111111;font-size:15.5px;line-height:1.25;margin:5px 0 4px}
+  .career-track li > span:last-child{color:#444444;font-size:13.5px;line-height:1.45}
 
   /* anotações */
   .notes-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:48px}
@@ -7614,11 +7614,11 @@
   /* responsivo */
   @media (max-width:1080px){
     .why-grid,.tools-grid,.notes-grid{grid-template-columns:1fr 1fr}
-    .career-track{grid-template-columns:repeat(3,1fr);gap:34px 18px}
+    .career-track{grid-template-columns:repeat(4,minmax(0,1fr));gap:38px 18px;padding-top:18px}.career-track::before{display:none}.career-track li{border-top:4px solid var(--teal);padding-top:18px}.career-track li::before{top:-11px}
   }
   @media (max-width:640px){
     .why-grid,.tools-grid,.notes-grid{grid-template-columns:1fr}
-    .career-track{grid-template-columns:1fr 1fr}
+    .career-track{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 16px}.career-track li:last-child{grid-column:span 2}
     .hero-brands{gap:12px 20px}
     .exp-actions .btn{flex:1 1 100%}
   }
