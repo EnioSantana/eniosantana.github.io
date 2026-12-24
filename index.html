@@ -2591,32 +2591,34 @@
     .appsheet-panel p{color:#b9cdd6}
     .appsheet-panel .chips li{border-color:rgba(255,255,255,.4);color:#dce8ec;background:transparent}
     .appsheet-phones{display:flex;gap:22px;justify-content:center}
-    .phone-frame{margin:0;text-align:center}
-    .phone-frame figcaption{margin-top:12px;font-size:13px;color:#9fb6c2}
-    .phone-screen{width:205px;height:364px;background:#000;border-radius:22px;border:3px solid #2a4757;box-shadow:0 18px 40px rgba(0,0,0,.45);overflow:hidden;display:flex;flex-direction:column;color:#fff;text-align:left}
-    .ps-top{display:flex;align-items:center;gap:8px;padding:10px 12px;background:#111;font-size:13px;font-weight:700}
-    .ps-top .ps-ico{margin-left:auto;font-size:14px;letter-spacing:4px}
-    .ps-tabs{display:flex;gap:12px;padding:8px 12px 0;font-size:11px;color:#9fb6c2;border-bottom:1px solid #222;white-space:nowrap}
-    .ps-tabs span{padding-bottom:6px}
-    .ps-tabs .on{color:#fff;border-bottom:2px solid #f5c518}
-    .ps-body{flex:1;padding:12px;display:flex;flex-direction:column;min-height:0}
-    .ps-bank{font-size:20px;font-weight:800;text-align:center}
-    .ps-val{font-size:22px;font-weight:800;text-align:center;margin:2px 0 10px}
-    .ps-rel{font-size:11px;color:#9fb6c2;border-top:1px solid #222;border-bottom:1px solid #222;padding:6px 0}
-    .ps-rel b{color:#fff;background:#444;border-radius:3px;padding:1px 6px;margin-left:6px}
-    .ps-legend{font-size:11px;color:#9fb6c2;margin:8px 0 4px}
-    .ps-legend i{display:inline-block;width:10px;height:10px;border-radius:50%;background:#2e7cd6;margin-right:6px}
-    .ps-bars{flex:1;display:flex;align-items:flex-end;gap:2px;min-height:0}
-    .ps-bars i{flex:1;background:#2e7cd6;display:block}
-    .ps-bars2{flex:1;display:flex;gap:6px;align-items:stretch;min-height:0;position:relative}
-    .ps-bars2::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:#555}
-    .ps-col{flex:1;display:flex;flex-direction:column;justify-content:center}
-    .ps-col i{display:block;background:#2e7cd6;width:100%}
-    .ps-nav{display:flex;background:#111;border-top:1px solid #222}
-    .ps-nav span{flex:1;text-align:center;font-size:9px;color:#9fb6c2;padding:7px 0 8px}
-    .ps-nav .on{background:#f5c518;color:#111;font-weight:700}
+    .as-frame{margin:0;text-align:center}
+    .as-frame figcaption{margin-top:12px;font-size:13px;color:#9fb6c2}
+    .as-screen{width:250px;height:444px;background:#000!important;border:3px solid #2a4757;box-shadow:0 18px 40px rgba(0,0,0,.45);overflow:hidden;display:flex;flex-direction:column;color:#fff;text-align:left}
+    .as-top{display:flex;align-items:center;gap:8px;padding:10px 12px;background:#111;font-size:13px;font-weight:700}
+    .as-top .as-ico{margin-left:auto;font-size:14px;letter-spacing:4px}
+    .as-tabs{display:flex;gap:6px;padding:8px 8px 0;font-size:10px;color:#9fb6c2;border-bottom:1px solid #222;white-space:nowrap;background:#000}
+    .as-tabs span{padding-bottom:6px}
+    .as-tabs .on{color:#fff;border-bottom:2px solid #f5c518}
+    .as-body{flex:1;padding:12px;display:flex;flex-direction:column;min-height:0;background:#000}
+    .as-bank{font-size:20px;font-weight:800;text-align:center}
+    .as-val{font-size:22px;font-weight:800;text-align:center;margin:2px 0 10px}
+    .as-rel{font-size:11px;color:#9fb6c2;border-top:1px solid #222;border-bottom:1px solid #222;padding:6px 0}
+    .as-rel b{color:#fff;background:#444;border-radius:3px;padding:1px 6px;margin-left:6px}
+    .as-legend{font-size:11px;color:#9fb6c2;margin:8px 0 4px}
+    .as-legend i{display:inline-block;width:10px;height:10px;border-radius:50%;background:#2e7cd6;margin-right:6px}
+    .as-bars{flex:1;display:flex;align-items:flex-end;gap:2px;min-height:0}
+    .as-bars i{flex:1;background:#2e7cd6;display:block}
+    .as-bars2{flex:1;display:flex;gap:6px;align-items:stretch;min-height:0;position:relative}
+    .as-bars2::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:#555}
+    .as-col{flex:1;display:flex;flex-direction:column;justify-content:center}
+    .as-col i{display:block;background:#2e7cd6;width:100%}
+    .as-avg{font-size:11px;color:#9fb6c2;border-top:1px solid #222;padding-top:8px;margin-top:8px}
+    .as-avg b{color:#fff}
+    .as-nav{display:flex;background:#111;border-top:1px solid #222}
+    .as-nav span{flex:1;text-align:center;font-size:9px;color:#9fb6c2;padding:7px 0 8px}
+    .as-nav .on{background:#f5c518;color:#111;font-weight:700}
     .appsheet-note{font-size:12px;color:#7e97a3;margin-top:18px}
-    @media (max-width:760px){.appsheet-panel{grid-template-columns:1fr}.appsheet-phones{gap:14px}.phone-screen{width:158px;height:281px}.ps-val{font-size:18px}.ps-bank{font-size:17px}}
+    @media (max-width:760px){.appsheet-panel{grid-template-columns:1fr}.appsheet-phones{gap:14px}.as-screen{width:160px;height:284px}.as-val{font-size:18px}.as-bank{font-size:17px}.as-tabs{font-size:8px;gap:4px;padding:6px 6px 0;overflow-x:auto}}
   </style>
   <section class="section" style="padding-top:0">
     <div class="wrap">
@@ -2630,30 +2632,31 @@
           <p class="appsheet-note">Telas ilustrativas, no estilo do aplicativo real.</p>
         </div>
         <div class="appsheet-phones">
-          <figure class="phone-frame">
-            <div class="phone-screen" role="img" aria-label="Tela ilustrativa do aplicativo em AppSheet: saldo do banco e movimentações">
-              <div class="ps-top">☰&nbsp; All Time <span class="ps-ico">⌕ ↻</span></div>
-              <div class="ps-tabs"><span class="on">Saldo Banco</span><span>Saldo Mes a Mes</span><span>Movimentações</span></div>
-              <div class="ps-body">
-                <div class="ps-bank">Inter</div>
-                <div class="ps-val">R$ 3.120,40</div>
-                <div class="ps-rel">Related Movimentações <b>128</b></div>
-                <div class="ps-legend"><i></i>Valor</div>
-                <div class="ps-bars"><i style="height:30%"></i><i style="height:55%"></i><i style="height:80%"></i><i style="height:40%"></i><i style="height:95%"></i><i style="height:60%"></i><i style="height:25%"></i><i style="height:70%"></i><i style="height:45%"></i><i style="height:85%"></i><i style="height:35%"></i><i style="height:65%"></i><i style="height:50%"></i><i style="height:90%"></i><i style="height:42%"></i><i style="height:78%"></i><i style="height:58%"></i><i style="height:33%"></i><i style="height:88%"></i><i style="height:48%"></i></div>
+          <figure class="as-frame">
+            <div class="as-screen" role="img" aria-label="Tela ilustrativa do aplicativo em AppSheet: saldo do banco e movimentações">
+              <div class="as-top">☰&nbsp; All Time <span class="as-ico">⌕ ↻</span></div>
+              <div class="as-tabs"><span class="on">Saldo Banco</span><span>Saldo Mes a Mes</span><span>Movimentações</span></div>
+              <div class="as-body">
+                <div class="as-bank">Inter</div>
+                <div class="as-val">R$ 3.120,40</div>
+                <div class="as-rel">Related Movimentações <b>128</b></div>
+                <div class="as-legend"><i></i>Valor</div>
+                <div class="as-bars"><i style="height:30%"></i><i style="height:55%"></i><i style="height:80%"></i><i style="height:40%"></i><i style="height:95%"></i><i style="height:60%"></i><i style="height:25%"></i><i style="height:70%"></i><i style="height:45%"></i><i style="height:85%"></i><i style="height:35%"></i><i style="height:65%"></i><i style="height:50%"></i><i style="height:90%"></i><i style="height:42%"></i><i style="height:78%"></i><i style="height:58%"></i><i style="height:33%"></i><i style="height:88%"></i><i style="height:48%"></i></div>
               </div>
-              <div class="ps-nav"><span>Dia Atual</span><span>Mês Atual</span><span>Movimentações</span><span class="on">All Time</span></div>
+              <div class="as-nav"><span>Dia Atual</span><span>Mês Atual</span><span>Movimentações</span><span class="on">All Time</span></div>
             </div>
             <figcaption>Saldo do banco e movimentações</figcaption>
           </figure>
-          <figure class="phone-frame">
-            <div class="phone-screen" role="img" aria-label="Tela ilustrativa do aplicativo em AppSheet: saldo médio mês a mês">
-              <div class="ps-top">☰&nbsp; All Time <span class="ps-ico">⌕ ↻</span></div>
-              <div class="ps-tabs"><span>Saldo Banco</span><span class="on">Saldo Mes a Mes</span><span>Movimentações</span></div>
-              <div class="ps-body">
-                <div class="ps-legend"><i></i>AVERAGE Saldo_Mes</div>
-                <div class="ps-bars2"><div class="ps-col"><i style="height:14px"></i><i style="height:0px"></i></div><div class="ps-col"><i style="height:46px"></i><i style="height:0px"></i></div><div class="ps-col"><i style="height:60px"></i><i style="height:0px"></i></div><div class="ps-col"><i style="height:0px"></i><i style="height:70px"></i></div><div class="ps-col"><i style="height:0px"></i><i style="height:30px"></i></div><div class="ps-col"><i style="height:8px"></i><i style="height:0px"></i></div><div class="ps-col"><i style="height:0px"></i><i style="height:22px"></i></div><div class="ps-col"><i style="height:34px"></i><i style="height:0px"></i></div><div class="ps-col"><i style="height:0px"></i><i style="height:26px"></i></div></div>
+          <figure class="as-frame">
+            <div class="as-screen" role="img" aria-label="Tela ilustrativa do aplicativo em AppSheet: saldo médio mês a mês">
+              <div class="as-top">☰&nbsp; All Time <span class="as-ico">⌕ ↻</span></div>
+              <div class="as-tabs"><span>Saldo Banco</span><span class="on">Saldo Mes a Mes</span><span>Movimentações</span></div>
+              <div class="as-body">
+                <div class="as-legend"><i></i>AVERAGE Saldo_Mes</div>
+                <div class="as-bars2"><div class="as-col"><i style="height:35px"></i><i style="height:0px"></i></div><div class="as-col"><i style="height:115px"></i><i style="height:0px"></i></div><div class="as-col"><i style="height:150px"></i><i style="height:0px"></i></div><div class="as-col"><i style="height:0px"></i><i style="height:175px"></i></div><div class="as-col"><i style="height:0px"></i><i style="height:75px"></i></div><div class="as-col"><i style="height:20px"></i><i style="height:0px"></i></div><div class="as-col"><i style="height:0px"></i><i style="height:55px"></i></div><div class="as-col"><i style="height:85px"></i><i style="height:0px"></i></div><div class="as-col"><i style="height:0px"></i><i style="height:65px"></i></div></div>
+                <div class="as-avg">Saldo médio: <b>R$ 412,30</b> / mês</div>
               </div>
-              <div class="ps-nav"><span>Dia Atual</span><span>Mês Atual</span><span>Movimentações</span><span class="on">All Time</span></div>
+              <div class="as-nav"><span>Dia Atual</span><span>Mês Atual</span><span>Movimentações</span><span class="on">All Time</span></div>
             </div>
             <figcaption>Saldo médio mês a mês</figcaption>
           </figure>
