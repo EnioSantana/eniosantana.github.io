@@ -1,0 +1,24 @@
+name: Gerar PDF do currículo
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - curriculo.html
+      - .github/workflows/curriculo-pdf.yml
+permissions:
+  contents: write
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: browser-actions/setup-chrome@v1
+      - name: Gerar PDF a partir do HTML
+        run: chrome --headless --disable-gpu --no-sandbox --no-pdf-header-footer --print-to-pdf=curriculo-enio-santana.pdf "file://$PWD/curriculo.html"
+      - name: Commitar PDF atualizado
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add curriculo-enio-santana.pdf
+          git diff --cached --quiet || git commit -m "Atualiza PDF do currículo (Grupo E-commerce 360)"
+          git push
