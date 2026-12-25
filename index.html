@@ -2472,6 +2472,27 @@
         <ul class="chips" aria-label="Canais de atuação">
           <li>Mercado Livre</li><li>Shopee</li><li>Amazon</li><li>Magalu</li><li>Loja Integrada</li>
         </ul>
+        <button class="btn btn-outline" id="btnCopyResumo" type="button" style="margin-top:18px;font-family:inherit;cursor:pointer">Copiar resumo profissional</button>
+        <script>
+        (function(){
+          var texto = "Enio Santana é Analista Sênior de E-commerce & Marketplaces no Ecommerce360 (Grupo E-commerce 360), com experiência em Mercado Livre, Shopee, Amazon e Magalu. Atua com gestão de marketplaces, ads e retail media, BI e automação. Entre seus resultados: R$ 350.303,46 de faturamento em 4 meses com ROAS de 10,7x em ads, e 8.011 vendas com 86% na Shopee em outra operação.";
+          var btn = document.getElementById("btnCopyResumo");
+          if(!btn) return;
+          btn.addEventListener("click", function(){
+            function done(){ btn.textContent = "Copiado!"; setTimeout(function(){ btn.textContent = "Copiar resumo profissional"; }, 2500); }
+            function fallback(){
+              var ta = document.createElement("textarea");
+              ta.value = texto; ta.style.position = "fixed"; ta.style.opacity = "0";
+              document.body.appendChild(ta); ta.select();
+              try { document.execCommand("copy"); done(); } catch(e){}
+              document.body.removeChild(ta);
+            }
+            if(navigator.clipboard && navigator.clipboard.writeText){
+              navigator.clipboard.writeText(texto).then(done, fallback);
+            } else { fallback(); }
+          });
+        })();
+        </script>
       </div>
       <div class="media tilt reveal">
         <img src="assets/retrato-enio-arte.webp" alt="Arte semi-abstrata de Enio Santana em teal e mint, a partir da foto dele" width="1200" height="750" style="object-position:center 15%" loading="lazy" decoding="async">
@@ -7962,7 +7983,7 @@
   });
 })();
 </script>
-<a class="whatsapp-float" href="https://wa.me/5512981182265" target="_blank" rel="noopener"
+<a class="whatsapp-float" href="https://wa.me/5512981182265?text=Ol%C3%A1%2C%20Enio!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar." target="_blank" rel="noopener"
    aria-label="Falar com Enio Santana no WhatsApp" title="Falar no WhatsApp">
   <svg viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.6-94-25.1l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 6.5-12 3.7-5.5-2.8-23.4-8.6-44.6-27.4-16.5-14.6-27.6-32.8-30.8-38.3-3.2-5.6-.3-8.6 2.4-11.4 2.5-2.5 5.5-6.4 8.3-9.6 2.8-3.2 4.6-8.3 6.9-12.5 2.3-4.2 1.2-7.8-.5-11.1-1.7-3.3-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.4-12.5-9.6-3.2-.2-6.9-.3-10.6-.3-3.7 0-9.7 1.4-14.8 6.9-5.1 5.5-19.4 20.4-19.4 49.7s20.4 57.7 23.2 61.8c2.8 4.2 40.1 61.1 97.2 85.7 36.3 15.6 36.3 16.9 48.4 16.9 12.1 0 39.1-4.8 44.6-11.1 5.5-6.4 5.5-18.5 5.5-21.3 0-2.8-1.1-4.2-6.6-6.9z"/></svg>
 </a>
