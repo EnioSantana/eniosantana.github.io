@@ -9,7 +9,7 @@ permissions:
   contents: write
 concurrency:
   group: curriculo-pdf
-    cancel-in-progress: false
+  cancel-in-progress: false
 
 
 
